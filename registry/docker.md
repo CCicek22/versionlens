@@ -1,7 +1,7 @@
 # Docker Image Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-11-28T09:19:53.330Z
+> Last updated: 2026-11-29T09:19:49.516Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 

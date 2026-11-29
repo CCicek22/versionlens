@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-11-28T09:19:53.330Z
+> Last updated: 2026-11-29T09:19:49.515Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -12,7 +12,7 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | fastapi | 0.165.0 |
-| uvicorn | 0.54.0 |
+| uvicorn | 0.55.0 |
 | flask | 3.1.3 |
 | django | 6.1.3 |
 | starlette | 1.10.0 |
@@ -166,7 +166,7 @@ Latest stable versions of popular Python packages.
 |---------|--------|
 | celery | 5.7.0 |
 | dramatiq | 2.2.1 |
-| rq | 3.0.0 |
+| rq | 3.0.1 |
 
 ### Image / Media
 
