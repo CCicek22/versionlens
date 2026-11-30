@@ -1,7 +1,7 @@
 # Docker Image Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-11-29T09:19:49.516Z
+> Last updated: 2026-11-30T09:26:33.749Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -27,7 +27,7 @@ Shows 3 variants: slim (smallest), alpine (minimal), debian (full).
 | traefik | 3.8.0 | - | - | - |
 | haproxy | 3.4.9 | - | - | - |
 | rabbitmq | 4.4.1 | - | 4.4.1-alpine | - |
-| memcached | 1.6.45 | - | 1.6.45-alpine | 1.6.45-trixie |
+| memcached | 1.6.46 | - | - | - |
 | elasticsearch | 9.5.7 | - | - | - |
 | ubuntu | 26.10 | - | - | - |
 | debian | 13.8 | 13.8-slim | - | - |
