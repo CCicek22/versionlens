@@ -1,7 +1,7 @@
 # Docker Image Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-11-30T09:26:33.749Z
+> Last updated: 2026-12-01T09:29:26.819Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -16,7 +16,7 @@ Shows 3 variants: slim (smallest), alpine (minimal), debian (full).
 | php | 8.6.0 | - | 8.6.0-alpine | 8.6.0-trixie |
 | golang | 1.27.4 | - | 1.27.4-alpine | 1.27.4-trixie |
 | openjdk | 27.0.1.1+4 | - | - | - |
-| rust | 1.100.1 | - | - | - |
+| rust | 1.100.1 | 1.100.1-slim | 1.100.1-alpine | 1.100.1-trixie |
 | postgres | 19.0 | - | 19.0-alpine | 19.0-trixie |
 | mysql | 26.10.0 | - | - | - |
 | mariadb | 13.1.2 | - | - | - |
@@ -25,7 +25,7 @@ Shows 3 variants: slim (smallest), alpine (minimal), debian (full).
 | nginx | 1.31.10 | - | 1.31.10-alpine | 1.31.10-trixie |
 | httpd | 2.4.71 | - | 2.4.71-alpine | 2.4.71-trixie |
 | traefik | 3.8.0 | - | - | - |
-| haproxy | 3.4.9 | - | - | - |
+| haproxy | 3.4.9 | - | 3.4.9-alpine | 3.4.9-trixie |
 | rabbitmq | 4.4.1 | - | 4.4.1-alpine | - |
 | memcached | 1.6.46 | - | - | - |
 | elasticsearch | 9.5.7 | - | - | - |

@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-11-30T09:26:33.748Z
+> Last updated: 2026-12-01T09:29:26.818Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -43,7 +43,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| pandas | 3.1.1 |
+| pandas | 3.1.2 |
 | numpy | 2.5.5 |
 | polars | 2.2.0 |
 | scipy | 1.18.1 |
@@ -68,14 +68,14 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| openai | 3.60.0 |
-| anthropic | 2.14.0 |
+| openai | 3.61.0 |
+| anthropic | 2.15.0 |
 | google-generativeai | 0.8.6 |
 | langchain | 1.5.2 |
 | langchain-core | 1.8.5 |
 | transformers | 5.24.1 |
 | torch | 2.15.0 |
-| tensorflow | 2.21.0 |
+| tensorflow | 2.22.0 |
 | scikit-learn | 1.9.1 |
 | huggingface-hub | 2.5.0 |
 | diffusers | 0.43.0 |
@@ -85,7 +85,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| crewai | 1.15.45 |
+| crewai | 1.15.47 |
 | autogen | 0.14.1 |
 | llama-index | 0.14.26 |
 
@@ -93,7 +93,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| boto3 | 1.44.15 |
+| boto3 | 1.44.16 |
 | google-cloud-storage | 3.17.2 |
 | firebase-admin | 7.8.0 |
 | azure-storage-blob | 12.31.1 |
@@ -158,7 +158,7 @@ Latest stable versions of popular Python packages.
 | qdrant-client | 1.20.0 |
 | pinecone-client | 6.0.0 |
 | chromadb | 1.5.9 |
-| weaviate-client | 4.25.0 |
+| weaviate-client | 4.25.1 |
 
 ### Task Queues
 
