@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-01T09:29:26.818Z
+> Last updated: 2026-12-02T09:28:45.183Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -68,12 +68,12 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| openai | 3.61.0 |
-| anthropic | 2.15.0 |
+| openai | 3.62.2 |
+| anthropic | 2.16.0 |
 | google-generativeai | 0.8.6 |
 | langchain | 1.5.2 |
 | langchain-core | 1.8.5 |
-| transformers | 5.24.1 |
+| transformers | 5.25.0 |
 | torch | 2.15.0 |
 | tensorflow | 2.22.0 |
 | scikit-learn | 1.9.1 |
@@ -93,7 +93,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| boto3 | 1.44.16 |
+| boto3 | 1.44.17 |
 | google-cloud-storage | 3.17.2 |
 | firebase-admin | 7.8.0 |
 | azure-storage-blob | 12.31.1 |
@@ -110,7 +110,7 @@ Latest stable versions of popular Python packages.
 | ruff | 0.17.6 |
 | pyright | 1.1.414 |
 | selenium | 4.54.0 |
-| playwright | 1.65.2 |
+| playwright | 1.65.3 |
 | locust | 2.47.0 |
 
 ### CLI & Utils
@@ -131,8 +131,8 @@ Latest stable versions of popular Python packages.
 |---------|--------|
 | pyjwt | 2.15.1 |
 | passlib | 1.9.5 |
-| cryptography | 50.0.2 |
-| bcrypt | 5.0.0 |
+| cryptography | 51.0.0 |
+| bcrypt | 5.1.0 |
 
 ### Payments
 
@@ -196,7 +196,7 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | graphene | 3.4.3 |
-| strawberry-graphql | 0.341.3 |
+| strawberry-graphql | 0.343.3 |
 
 ### Config / Env
 

@@ -1,7 +1,7 @@
 # Docker Image Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-01T09:29:26.819Z
+> Last updated: 2026-12-02T09:28:45.184Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -10,7 +10,7 @@ Shows 3 variants: slim (smallest), alpine (minimal), debian (full).
 
 | Image | Version | Slim | Alpine | Debian |
 |-------|---------|------|--------|--------|
-| node | 26.13.1 | 26.13.1-slim | 26.13.1-alpine | 26.13.1-trixie |
+| node | 26.14.0 | 26.14.0-slim | 26.14.0-alpine | 26.14.0-trixie |
 | python | 3.15.2 | 3.15.2-slim | 3.15.2-alpine | 3.15.2-trixie |
 | ruby | 4.0.10 | 4.0.10-slim | 4.0.10-alpine | 4.0.10-trixie |
 | php | 8.6.0 | - | 8.6.0-alpine | 8.6.0-trixie |
