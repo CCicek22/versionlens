@@ -1,7 +1,7 @@
 # npm Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-02T09:28:45.182Z
+> Last updated: 2026-12-03T09:29:18.311Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -13,10 +13,10 @@ Latest stable versions of popular npm packages.
 |---------|--------|
 | react | 19.3.1 |
 | react-dom | 19.3.1 |
-| next | 16.4.6 |
-| vue | 3.5.46 |
+| next | 16.5.0 |
+| vue | 3.5.47 |
 | nuxt | 4.7.1 |
-| svelte | 5.59.2 |
+| svelte | 5.60.0 |
 | @sveltejs/kit | 3.4.1 |
 | angular | 1.8.3 |
 | @angular/core | 22.3.2 |
@@ -30,8 +30,8 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | react-native | 0.88.1 |
-| expo | 58.1.0 |
-| @expo/cli | 58.1.22 |
+| expo | 58.1.1 |
+| @expo/cli | 58.1.23 |
 | @react-navigation/native | 7.5.2 |
 
 ### Routing
@@ -105,9 +105,9 @@ Latest stable versions of popular npm packages.
 | nest | 0.1.6 |
 | @nestjs/core | 12.6.3 |
 | trpc | 0.11.3 |
-| @trpc/server | 11.35.2 |
-| @trpc/client | 11.35.2 |
-| axios | 1.21.1 |
+| @trpc/server | 11.36.1 |
+| @trpc/client | 11.36.1 |
+| axios | 1.22.0 |
 | ky | 2.2.0 |
 | got | 16.2.0 |
 
@@ -115,8 +115,8 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| @apollo/client | 4.3.8 |
-| @apollo/server | 5.5.3 |
+| @apollo/client | 4.3.9 |
+| @apollo/server | 5.5.4 |
 | graphql | 17.1.0 |
 | urql | 5.0.4 |
 
@@ -132,13 +132,13 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | drizzle-orm | 0.45.4 |
-| prisma | 8.0.0-rc.36 |
+| prisma | 8.0.0-rc.39 |
 | @prisma/client | 7.10.1 |
 | typeorm | 1.1.3 |
 | knex | 3.3.0 |
-| mongoose | 9.13.1 |
+| mongoose | 9.13.2 |
 | sequelize | 6.37.8 |
-| ioredis | 6.1.0 |
+| ioredis | 6.1.1 |
 | pg | 8.23.1 |
 
 ### Auth
@@ -164,14 +164,14 @@ Latest stable versions of popular npm packages.
 |---------|--------|
 | firebase | 13.4.0 |
 | firebase-admin | 14.5.1 |
-| firebase-tools | 15.37.0 |
+| firebase-tools | 15.38.0 |
 | @supabase/supabase-js | 2.120.0 |
 
 ### Cloud SDKs
 
 | Package | Latest |
 |---------|--------|
-| @aws-sdk/client-s3 | 3.1183.0 |
+| @aws-sdk/client-s3 | 3.1184.0 |
 | @google-cloud/storage | 9.0.0 |
 | @azure/storage-blob | 12.34.0 |
 
@@ -179,10 +179,10 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| openai | 7.68.0 |
+| openai | 7.69.0 |
 | @anthropic-ai/sdk | 1.16.0 |
 | @google/generative-ai | 0.24.1 |
-| ai | 7.0.187 |
+| ai | 7.0.188 |
 | langchain | 1.6.9 |
 | @langchain/core | 1.5.1 |
 
@@ -200,7 +200,7 @@ Latest stable versions of popular npm packages.
 | supertest | 7.3.2 |
 | puppeteer | 26.0.0 |
 | selenium-webdriver | 4.54.0 |
-| @storybook/react | 11.0.0 |
+| @storybook/react | 11.0.1 |
 
 ### Build & Dev Tools
 
@@ -212,9 +212,9 @@ Latest stable versions of popular npm packages.
 | esbuild | 0.28.2 |
 | tsup | 9.0.0 |
 | turbo | 2.11.13 |
-| rollup | 4.69.2 |
+| rollup | 4.69.3 |
 | eslint | 10.16.0 |
-| prettier | 3.10.1 |
+| prettier | 3.10.2 |
 | biome | 0.3.3 |
 | oxlint | 1.96.0 |
 
@@ -231,7 +231,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| nodemailer | 10.6.2 |
+| nodemailer | 10.6.3 |
 | resend | 6.41.0 |
 | @sendgrid/mail | 8.1.6 |
 
@@ -247,7 +247,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| bullmq | 6.7.10 |
+| bullmq | 6.7.11 |
 | bee-queue | 2.0.0 |
 
 ### i18n
