@@ -1,7 +1,7 @@
 # CLI Tools & GitHub Releases
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-03T09:29:18.312Z
+> Last updated: 2026-12-04T09:22:15.913Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -9,15 +9,15 @@ Latest versions of popular developer tools.
 
 | Tool | Latest | Repository |
 |------|--------|------------|
-| pnpm | 12.25.1 | pnpm/pnpm |
+| pnpm | 12.26.0 | pnpm/pnpm |
 | Yarn | 4.19.0 | yarnpkg/berry |
 | uv (Python) | 0.13.12 | astral-sh/uv |
 | Poetry | 2.5.2 | python-poetry/poetry |
-| GitHub CLI (gh) | 2.106.0 | cli/cli |
+| GitHub CLI (gh) | 2.106.1 | cli/cli |
 | Vercel CLI | 2.11.13 | vercel/vercel |
 | Supabase CLI | 3.5.0 | supabase/cli |
-| Firebase CLI | 15.38.0 | firebase/firebase-tools |
-| Netlify CLI | 27.22.0 | netlify/cli |
+| Firebase CLI | 15.38.1 | firebase/firebase-tools |
+| Netlify CLI | 27.23.0 | netlify/cli |
 | Terraform | 1.17.3 | hashicorp/terraform |
 | Kubernetes | 1.37.3 | kubernetes/kubernetes |
 | Helm | 4.3.2 | helm/helm |

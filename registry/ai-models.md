@@ -1,7 +1,7 @@
 # AI Model IDs
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-03T09:29:18.312Z
+> Last updated: 2026-12-04T09:22:15.913Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -67,10 +67,10 @@ No API keys needed.
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
 | Llama-3.1-8B-Instruct | `meta-llama/Llama-3.1-8B-Instruct` | ? params | 3.7M |
-| Llama-3.2-1B-Instruct | `meta-llama/Llama-3.2-1B-Instruct` | ? params | 1.4M |
+| Llama-3.2-1B-Instruct | `meta-llama/Llama-3.2-1B-Instruct` | ? params | 1.5M |
 | Llama-3.2-1B | `meta-llama/Llama-3.2-1B` | ? params | 0.8M |
 | Llama-3.2-3B-Instruct | `meta-llama/Llama-3.2-3B-Instruct` | ? params | 0.6M |
-| Meta-Llama-3-8B-Instruct | `meta-llama/Meta-Llama-3-8B-Instruct` | ? params | 0.6M |
+| Meta-Llama-3-8B-Instruct | `meta-llama/Meta-Llama-3-8B-Instruct` | ? params | 0.5M |
 | Llama-3.1-405B-FP8 | `meta-llama/Llama-3.1-405B-FP8` | ? params | 0.4M |
 | Llama-3.1-8B | `meta-llama/Llama-3.1-8B` | ? params | 0.4M |
 | Llama-3.2-3B | `meta-llama/Llama-3.2-3B` | ? params | 0.3M |
@@ -81,8 +81,8 @@ No API keys needed.
 |-------|----------------|------|-----------|
 | DeepSeek-V3.2 | `deepseek-ai/DeepSeek-V3.2` | ? params | 13.5M |
 | DeepSeek-R1 | `deepseek-ai/DeepSeek-R1` | ? params | 1.9M |
-| DeepSeek-V4-Flash-0731 | `deepseek-ai/DeepSeek-V4-Flash-0731` | ? params | 0.9M |
 | DeepSeek-V3 | `deepseek-ai/DeepSeek-V3` | ? params | 0.9M |
+| DeepSeek-V4-Flash-0731 | `deepseek-ai/DeepSeek-V4-Flash-0731` | ? params | 0.9M |
 | DeepSeek-V4-Flash | `deepseek-ai/DeepSeek-V4-Flash` | ? params | 0.8M |
 | DeepSeek-V4.1-Flash | `deepseek-ai/DeepSeek-V4.1-Flash` | ? params | 0.7M |
 
@@ -93,8 +93,8 @@ No API keys needed.
 | Qwen3-4B-Instruct-2507 | `Qwen/Qwen3-4B-Instruct-2507` | ? params | 17.2M |
 | Qwen3-14B | `Qwen/Qwen3-14B` | ? params | 13.2M |
 | Qwen3-0.6B | `Qwen/Qwen3-0.6B` | ? params | 12.6M |
-| Qwen2.5-7B-Instruct | `Qwen/Qwen2.5-7B-Instruct` | ? params | 5.5M |
 | Qwen3-Embedding-0.6B | `Qwen/Qwen3-Embedding-0.6B` | ? params | 5.5M |
+| Qwen2.5-7B-Instruct | `Qwen/Qwen2.5-7B-Instruct` | ? params | 5.4M |
 | Qwen3-8B | `Qwen/Qwen3-8B` | ? params | 5.4M |
 | Qwen2.5-1.5B-Instruct | `Qwen/Qwen2.5-1.5B-Instruct` | ? params | 4.3M |
 | Qwen3-32B | `Qwen/Qwen3-32B` | ? params | 4.1M |
@@ -135,9 +135,9 @@ No API keys needed.
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| Qwen3.6-35B-A3B-NVFP4 | `nvidia/Qwen3.6-35B-A3B-NVFP4` | ? params | 3.2M |
-| Gemma-4-26B-A4B-NVFP4 | `nvidia/Gemma-4-26B-A4B-NVFP4` | ? params | 1.7M |
-| NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4 | `nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4` | ? params | 0.8M |
+| Qwen3.6-35B-A3B-NVFP4 | `nvidia/Qwen3.6-35B-A3B-NVFP4` | ? params | 3.1M |
+| Gemma-4-26B-A4B-NVFP4 | `nvidia/Gemma-4-26B-A4B-NVFP4` | ? params | 1.8M |
+| NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4 | `nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4` | ? params | 0.7M |
 | NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4 | `nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4` | ? params | 0.7M |
 
 ### OpenAI (Open-weight)
@@ -150,4 +150,4 @@ No API keys needed.
 | gpt-oss-safeguard-120b | `openai/gpt-oss-safeguard-120b` | ? params | 0.0M |
 
 ---
-*Last updated: 2026-12-03 | Open models auto-fetched from HuggingFace*
+*Last updated: 2026-12-04 | Open models auto-fetched from HuggingFace*

@@ -1,7 +1,7 @@
 # Rust Crate Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-03T09:29:18.312Z
+> Last updated: 2026-12-04T09:22:15.913Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 

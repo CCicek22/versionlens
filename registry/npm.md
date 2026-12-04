@@ -1,7 +1,7 @@
 # npm Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-03T09:29:18.311Z
+> Last updated: 2026-12-04T09:22:15.911Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -16,13 +16,13 @@ Latest stable versions of popular npm packages.
 | next | 16.5.0 |
 | vue | 3.5.47 |
 | nuxt | 4.7.1 |
-| svelte | 5.60.0 |
+| svelte | 5.60.2 |
 | @sveltejs/kit | 3.4.1 |
 | angular | 1.8.3 |
 | @angular/core | 22.3.2 |
 | solid-js | 2.0.4 |
 | astro | 7.4.14 |
-| remix | 3.3.0 |
+| remix | 3.4.0 |
 | gatsby | 5.16.1 |
 
 ### React Native / Mobile
@@ -61,7 +61,7 @@ Latest stable versions of popular npm packages.
 |---------|--------|
 | @mui/material | 9.6.0 |
 | @chakra-ui/react | 3.38.0 |
-| @mantine/core | 9.8.3 |
+| @mantine/core | 9.9.0 |
 | @radix-ui/react-dialog | 1.3.1 |
 | @headlessui/react | 2.2.10 |
 | antd | 6.7.2 |
@@ -92,7 +92,7 @@ Latest stable versions of popular npm packages.
 | joi | 18.3.2 |
 | react-hook-form | 7.92.0 |
 | @hookform/resolvers | 7.0.10 |
-| valibot | 1.5.0 |
+| valibot | 1.6.0 |
 
 ### API & Server
 
@@ -105,8 +105,8 @@ Latest stable versions of popular npm packages.
 | nest | 0.1.6 |
 | @nestjs/core | 12.6.3 |
 | trpc | 0.11.3 |
-| @trpc/server | 11.36.1 |
-| @trpc/client | 11.36.1 |
+| @trpc/server | 11.36.2 |
+| @trpc/client | 11.36.2 |
 | axios | 1.22.0 |
 | ky | 2.2.0 |
 | got | 16.2.0 |
@@ -134,7 +134,7 @@ Latest stable versions of popular npm packages.
 | drizzle-orm | 0.45.4 |
 | prisma | 8.0.0-rc.39 |
 | @prisma/client | 7.10.1 |
-| typeorm | 1.1.3 |
+| typeorm | 1.1.4 |
 | knex | 3.3.0 |
 | mongoose | 9.13.2 |
 | sequelize | 6.37.8 |
@@ -156,7 +156,7 @@ Latest stable versions of popular npm packages.
 |---------|--------|
 | stripe | 23.2.0 |
 | @stripe/stripe-js | 10.5.0 |
-| @stripe/react-stripe-js | 7.1.0 |
+| @stripe/react-stripe-js | 8.0.0 |
 
 ### Firebase / Supabase
 
@@ -164,7 +164,7 @@ Latest stable versions of popular npm packages.
 |---------|--------|
 | firebase | 13.4.0 |
 | firebase-admin | 14.5.1 |
-| firebase-tools | 15.38.0 |
+| firebase-tools | 15.38.1 |
 | @supabase/supabase-js | 2.120.0 |
 
 ### Cloud SDKs
@@ -180,11 +180,11 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | openai | 7.69.0 |
-| @anthropic-ai/sdk | 1.16.0 |
+| @anthropic-ai/sdk | 1.17.0 |
 | @google/generative-ai | 0.24.1 |
-| ai | 7.0.188 |
-| langchain | 1.6.9 |
-| @langchain/core | 1.5.1 |
+| ai | 7.1.0 |
+| langchain | 1.6.10 |
+| @langchain/core | 1.5.2 |
 
 ### Testing
 
@@ -200,7 +200,7 @@ Latest stable versions of popular npm packages.
 | supertest | 7.3.2 |
 | puppeteer | 26.0.0 |
 | selenium-webdriver | 4.54.0 |
-| @storybook/react | 11.0.1 |
+| @storybook/react | 11.0.2 |
 
 ### Build & Dev Tools
 
@@ -241,13 +241,13 @@ Latest stable versions of popular npm packages.
 |---------|--------|
 | multer | 2.5.0 |
 | sharp | 0.35.6 |
-| jimp | 2.2.2 |
+| jimp | 2.3.0 |
 
 ### Queue & Jobs
 
 | Package | Latest |
 |---------|--------|
-| bullmq | 6.7.11 |
+| bullmq | 6.7.12 |
 | bee-queue | 2.0.0 |
 
 ### i18n
@@ -292,7 +292,7 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | lerna | 10.1.3 |
-| nx | 24.1.0 |
+| nx | 24.1.1 |
 | @changesets/cli | 3.1.0 |
 
 ### Runtime & Package Managers
@@ -302,6 +302,6 @@ Latest stable versions of popular npm packages.
 | bun | 1.4.5 |
 | tsx | 4.23.15 |
 | ts-node | 10.9.2 |
-| pnpm | 12.25.1 |
+| pnpm | 12.26.0 |
 | yarn | 1.22.22 |
 
