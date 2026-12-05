@@ -1,7 +1,7 @@
 # Rust Crate Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-04T09:22:15.913Z
+> Last updated: 2026-12-05T09:19:37.684Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -12,7 +12,7 @@ Latest stable versions from crates.io.
 | tokio | 1.54.1 |
 | async-std | 1.13.2 |
 | smol | 2.0.2 |
-| actix-web | 4.20.0 |
+| actix-web | 4.21.0 |
 | axum | 0.8.9 |
 | rocket | 0.6.0-rc.1 |
 | warp | 0.4.4 |
@@ -25,7 +25,7 @@ Latest stable versions from crates.io.
 | toml | 1.2.3+spec-1.1.0 |
 | csv | 1.4.0 |
 | sqlx | 0.9.1 |
-| diesel | 2.4.0 |
+| diesel | 2.4.1 |
 | sea-orm | 2.0.4 |
 | rusqlite | 0.43.0 |
 | redis | 2.0.0-rc.4 |

@@ -1,7 +1,7 @@
 # Docker Image Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-04T09:22:15.913Z
+> Last updated: 2026-12-05T09:19:37.684Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -21,13 +21,13 @@ Shows 3 variants: slim (smallest), alpine (minimal), debian (full).
 | mysql | 26.10.0 | - | - | - |
 | mariadb | 13.1.2 | - | - | - |
 | mongo | 9.0.8 | - | - | - |
-| redis | 8.12.0 | - | 8.12.0-alpine | 8.12.0-trixie |
+| redis | 8.12.1 | - | 8.12.1-alpine | 8.12.1-trixie |
 | nginx | 1.31.10 | - | 1.31.10-alpine | 1.31.10-trixie |
 | httpd | 2.4.71 | - | 2.4.71-alpine | 2.4.71-trixie |
 | traefik | 3.8.0 | - | - | - |
 | haproxy | 3.4.9 | - | 3.4.9-alpine | 3.4.9-trixie |
 | rabbitmq | 4.4.1 | - | 4.4.1-alpine | - |
-| memcached | latest | - | - | - |
+| memcached | 1.6.46 | - | 1.6.46-alpine | 1.6.46-trixie |
 | elasticsearch | 9.5.7 | - | - | - |
 | ubuntu | 26.10 | - | - | - |
 | debian | 13.8 | 13.8-slim | - | - |

@@ -1,7 +1,7 @@
 # npm Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-04T09:22:15.911Z
+> Last updated: 2026-12-05T09:19:37.683Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -17,7 +17,7 @@ Latest stable versions of popular npm packages.
 | vue | 3.5.47 |
 | nuxt | 4.7.1 |
 | svelte | 5.60.2 |
-| @sveltejs/kit | 3.4.1 |
+| @sveltejs/kit | 3.5.0 |
 | angular | 1.8.3 |
 | @angular/core | 22.3.2 |
 | solid-js | 2.0.4 |
@@ -62,7 +62,7 @@ Latest stable versions of popular npm packages.
 | @mui/material | 9.6.0 |
 | @chakra-ui/react | 3.38.0 |
 | @mantine/core | 9.9.0 |
-| @radix-ui/react-dialog | 1.3.1 |
+| @radix-ui/react-dialog | 1.3.2 |
 | @headlessui/react | 2.2.10 |
 | antd | 6.7.2 |
 
@@ -79,7 +79,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| framer-motion | 14.14.0 |
+| framer-motion | 15.0.1 |
 | gsap | 3.15.1 |
 | @react-spring/web | 10.1.2 |
 
@@ -91,7 +91,7 @@ Latest stable versions of popular npm packages.
 | yup | 1.7.1 |
 | joi | 18.3.2 |
 | react-hook-form | 7.92.0 |
-| @hookform/resolvers | 7.0.10 |
+| @hookform/resolvers | 7.0.12 |
 | valibot | 1.6.0 |
 
 ### API & Server
@@ -105,8 +105,8 @@ Latest stable versions of popular npm packages.
 | nest | 0.1.6 |
 | @nestjs/core | 12.6.3 |
 | trpc | 0.11.3 |
-| @trpc/server | 11.36.2 |
-| @trpc/client | 11.36.2 |
+| @trpc/server | 11.36.4 |
+| @trpc/client | 11.36.4 |
 | axios | 1.22.0 |
 | ky | 2.2.0 |
 | got | 16.2.0 |
@@ -118,7 +118,7 @@ Latest stable versions of popular npm packages.
 | @apollo/client | 4.3.9 |
 | @apollo/server | 5.5.4 |
 | graphql | 17.1.0 |
-| urql | 5.0.4 |
+| urql | 5.0.5 |
 
 ### WebSocket / Realtime
 
@@ -132,7 +132,7 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | drizzle-orm | 0.45.4 |
-| prisma | 8.0.0-rc.39 |
+| prisma | 8.0.0-rc.40 |
 | @prisma/client | 7.10.1 |
 | typeorm | 1.1.4 |
 | knex | 3.3.0 |
@@ -171,7 +171,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| @aws-sdk/client-s3 | 3.1184.0 |
+| @aws-sdk/client-s3 | 3.1185.0 |
 | @google-cloud/storage | 9.0.0 |
 | @azure/storage-blob | 12.34.0 |
 
@@ -179,10 +179,10 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| openai | 7.69.0 |
+| openai | 7.71.0 |
 | @anthropic-ai/sdk | 1.17.0 |
 | @google/generative-ai | 0.24.1 |
-| ai | 7.1.0 |
+| ai | 7.1.1 |
 | langchain | 1.6.10 |
 | @langchain/core | 1.5.2 |
 
@@ -212,7 +212,7 @@ Latest stable versions of popular npm packages.
 | esbuild | 0.28.2 |
 | tsup | 9.0.0 |
 | turbo | 2.11.13 |
-| rollup | 4.69.3 |
+| rollup | 4.70.0 |
 | eslint | 10.16.0 |
 | prettier | 3.10.2 |
 | biome | 0.3.3 |
@@ -222,7 +222,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| @swc/core | 1.16.22 |
+| @swc/core | 1.16.30 |
 | babel-loader | 10.1.1 |
 | postcss | 8.5.34 |
 | autoprefixer | 10.7.1 |
@@ -232,7 +232,7 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | nodemailer | 10.6.3 |
-| resend | 6.41.0 |
+| resend | 6.42.0 |
 | @sendgrid/mail | 8.1.6 |
 
 ### File & Image
@@ -254,7 +254,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| i18next | 27.2.10 |
+| i18next | 27.2.11 |
 | react-i18next | 18.0.3 |
 
 ### Markdown / Content

@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-04T09:22:15.912Z
+> Last updated: 2026-12-05T09:19:37.683Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -34,7 +34,7 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | pydantic | 2.14.4 |
-| sqlalchemy | 2.1.9 |
+| sqlalchemy | 2.1.10 |
 | alembic | 1.20.1 |
 | tortoise-orm | 1.1.9 |
 | marshmallow | 4.4.0 |
@@ -68,16 +68,16 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| openai | 3.63.0 |
+| openai | 3.65.0 |
 | anthropic | 2.17.0 |
 | google-generativeai | 0.8.6 |
 | langchain | 1.5.2 |
-| langchain-core | 1.9.0 |
+| langchain-core | 1.9.1 |
 | transformers | 5.26.0 |
 | torch | 2.15.0 |
 | tensorflow | 2.22.0 |
 | scikit-learn | 1.9.1 |
-| huggingface-hub | 2.5.0 |
+| huggingface-hub | 2.6.0 |
 | diffusers | 0.43.0 |
 | accelerate | 1.16.0 |
 
@@ -85,7 +85,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| crewai | 1.15.49 |
+| crewai | 1.15.50 |
 | autogen | 0.14.1 |
 | llama-index | 0.14.26 |
 
@@ -93,7 +93,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| boto3 | 1.44.18 |
+| boto3 | 1.44.19 |
 | google-cloud-storage | 3.17.3 |
 | firebase-admin | 7.8.0 |
 | azure-storage-blob | 12.31.1 |
