@@ -1,7 +1,7 @@
 # Rust Crate Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-05T09:19:37.684Z
+> Last updated: 2026-12-06T09:19:39.548Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -19,7 +19,7 @@ Latest stable versions from crates.io.
 | poem | 3.1.12 |
 | hyper | 1.13.0 |
 | reqwest | 0.13.5 |
-| ureq | 3.5.2 |
+| ureq | 3.6.0 |
 | serde | 1.0.229 |
 | serde_json | 1.0.154 |
 | toml | 1.2.3+spec-1.1.0 |
@@ -28,7 +28,7 @@ Latest stable versions from crates.io.
 | diesel | 2.4.1 |
 | sea-orm | 2.0.4 |
 | rusqlite | 0.43.0 |
-| redis | 2.0.0-rc.4 |
+| redis | 2.0.0-rc.5 |
 | deadpool-redis | 0.23.1 |
 | clap | 4.6.10 |
 | structopt | 0.3.26 |
