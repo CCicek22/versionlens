@@ -1,7 +1,7 @@
 # CLI Tools & GitHub Releases
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-06T09:19:39.548Z
+> Last updated: 2026-12-07T09:25:12.640Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -20,7 +20,7 @@ Latest versions of popular developer tools.
 | Netlify CLI | 27.23.0 | netlify/cli |
 | Terraform | 1.17.3 | hashicorp/terraform |
 | Kubernetes | 1.37.3 | kubernetes/kubernetes |
-| Helm | 4.3.2 | helm/helm |
+| Helm | 4.3.3 | helm/helm |
 | Docker Compose | 5.8.1 | docker/compose |
 | Pulumi | 3.279.0 | pulumi/pulumi |
 | Argo CD | 3.6.4 | argoproj/argo-cd |

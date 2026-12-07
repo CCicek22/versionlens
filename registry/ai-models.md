@@ -1,7 +1,7 @@
 # AI Model IDs
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-06T09:19:39.548Z
+> Last updated: 2026-12-07T09:25:12.640Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -81,10 +81,10 @@ No API keys needed.
 |-------|----------------|------|-----------|
 | DeepSeek-V3.2 | `deepseek-ai/DeepSeek-V3.2` | ? params | 14.1M |
 | DeepSeek-R1 | `deepseek-ai/DeepSeek-R1` | ? params | 2.0M |
-| DeepSeek-V3 | `deepseek-ai/DeepSeek-V3` | ? params | 0.9M |
 | DeepSeek-V4-Flash-0731 | `deepseek-ai/DeepSeek-V4-Flash-0731` | ? params | 0.9M |
+| DeepSeek-V3 | `deepseek-ai/DeepSeek-V3` | ? params | 0.9M |
 | DeepSeek-V4-Flash | `deepseek-ai/DeepSeek-V4-Flash` | ? params | 0.8M |
-| DeepSeek-V4.1-Flash | `deepseek-ai/DeepSeek-V4.1-Flash` | ? params | 0.6M |
+| DeepSeek-R1-Distill-Qwen-32B | `deepseek-ai/DeepSeek-R1-Distill-Qwen-32B` | ? params | 0.6M |
 
 ### Qwen (Alibaba)
 
@@ -115,7 +115,7 @@ No API keys needed.
 |-------|----------------|------|-----------|
 | gemma-2-9b-it | `google/gemma-2-9b-it` | ? params | 0.4M |
 | gemma-2-2b-it | `google/gemma-2-2b-it` | ? params | 0.3M |
-| gemma-4-26B-A4B-it-assistant | `google/gemma-4-26B-A4B-it-assistant` | ? params | 0.3M |
+| gemma-4-26B-A4B-it-assistant | `google/gemma-4-26B-A4B-it-assistant` | ? params | 0.2M |
 | gemma-3-1b-it | `google/gemma-3-1b-it` | ? params | 0.2M |
 | gemma-2b | `google/gemma-2b` | ? params | 0.1M |
 | gemma-4-31B-it-assistant | `google/gemma-4-31B-it-assistant` | ? params | 0.1M |
@@ -135,8 +135,8 @@ No API keys needed.
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| Qwen3.6-35B-A3B-NVFP4 | `nvidia/Qwen3.6-35B-A3B-NVFP4` | ? params | 2.9M |
-| Gemma-4-26B-A4B-NVFP4 | `nvidia/Gemma-4-26B-A4B-NVFP4` | ? params | 1.8M |
+| Qwen3.6-35B-A3B-NVFP4 | `nvidia/Qwen3.6-35B-A3B-NVFP4` | ? params | 2.8M |
+| Gemma-4-26B-A4B-NVFP4 | `nvidia/Gemma-4-26B-A4B-NVFP4` | ? params | 1.7M |
 | NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4 | `nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4` | ? params | 0.7M |
 | NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4 | `nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4` | ? params | 0.7M |
 
@@ -150,4 +150,4 @@ No API keys needed.
 | gpt-oss-safeguard-120b | `openai/gpt-oss-safeguard-120b` | ? params | 0.0M |
 
 ---
-*Last updated: 2026-12-06 | Open models auto-fetched from HuggingFace*
+*Last updated: 2026-12-07 | Open models auto-fetched from HuggingFace*

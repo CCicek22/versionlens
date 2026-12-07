@@ -1,7 +1,7 @@
 # Rust Crate Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-06T09:19:39.548Z
+> Last updated: 2026-12-07T09:25:12.639Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -21,7 +21,7 @@ Latest stable versions from crates.io.
 | reqwest | 0.13.5 |
 | ureq | 3.6.0 |
 | serde | 1.0.229 |
-| serde_json | 1.0.154 |
+| serde_json | 1.0.157 |
 | toml | 1.2.3+spec-1.1.0 |
 | csv | 1.4.0 |
 | sqlx | 0.9.1 |
