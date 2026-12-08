@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-07T09:25:12.638Z
+> Last updated: 2026-12-08T09:22:04.088Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -12,7 +12,7 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | fastapi | 0.165.2 |
-| uvicorn | 0.55.0 |
+| uvicorn | 0.56.0 |
 | flask | 3.1.3 |
 | django | 6.1.4 |
 | starlette | 1.10.0 |
@@ -68,12 +68,12 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| openai | 3.65.0 |
-| anthropic | 2.17.0 |
+| openai | 3.66.0 |
+| anthropic | 2.18.0 |
 | google-generativeai | 0.8.6 |
 | langchain | 1.5.2 |
 | langchain-core | 1.9.2 |
-| transformers | 5.26.0 |
+| transformers | 5.27.0 |
 | torch | 2.15.0 |
 | tensorflow | 2.22.0 |
 | scikit-learn | 1.9.1 |
@@ -93,8 +93,8 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| boto3 | 1.44.19 |
-| google-cloud-storage | 3.17.3 |
+| boto3 | 1.44.20 |
+| google-cloud-storage | 3.18.0 |
 | firebase-admin | 7.8.0 |
 | azure-storage-blob | 12.31.1 |
 
@@ -196,7 +196,7 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | graphene | 3.4.3 |
-| strawberry-graphql | 0.345.1 |
+| strawberry-graphql | 0.345.3 |
 
 ### Config / Env
 

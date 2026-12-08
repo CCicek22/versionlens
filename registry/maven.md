@@ -1,7 +1,7 @@
 # Java / Kotlin (Maven) Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-07T09:25:12.639Z
+> Last updated: 2026-12-08T09:22:04.088Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -41,7 +41,7 @@ Latest stable versions from Maven Central.
 
 | Package | Maven ID | Latest |
 |---------|----------|--------|
-| Hibernate ORM | `org.hibernate.orm:hibernate-core` | 7.4.17.Final |
+| Hibernate ORM | `org.hibernate.orm:hibernate-core` | 7.4.18.Final |
 | MyBatis | `org.mybatis:mybatis` | 3.6.0 |
 | Flyway | `org.flywaydb:flyway-core` | 13.13.0 |
 | Liquibase | `org.liquibase:liquibase-core` | 5.0.4 |

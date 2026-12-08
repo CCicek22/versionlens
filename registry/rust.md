@@ -1,7 +1,7 @@
 # Rust Crate Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-07T09:25:12.639Z
+> Last updated: 2026-12-08T09:22:04.088Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -17,7 +17,7 @@ Latest stable versions from crates.io.
 | rocket | 0.6.0-rc.1 |
 | warp | 0.4.4 |
 | poem | 3.1.12 |
-| hyper | 1.13.0 |
+| hyper | 1.13.1 |
 | reqwest | 0.13.5 |
 | ureq | 3.6.0 |
 | serde | 1.0.229 |
