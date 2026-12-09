@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-08T09:22:04.088Z
+> Last updated: 2026-12-09T09:25:51.911Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -11,7 +11,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| fastapi | 0.165.2 |
+| fastapi | 0.166.0 |
 | uvicorn | 0.56.0 |
 | flask | 3.1.3 |
 | django | 6.1.4 |
@@ -71,7 +71,7 @@ Latest stable versions of popular Python packages.
 | openai | 3.66.0 |
 | anthropic | 2.18.0 |
 | google-generativeai | 0.8.6 |
-| langchain | 1.5.2 |
+| langchain | 1.5.3 |
 | langchain-core | 1.9.2 |
 | transformers | 5.27.0 |
 | torch | 2.15.0 |
@@ -85,7 +85,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| crewai | 1.15.50 |
+| crewai | 1.15.51 |
 | autogen | 0.14.1 |
 | llama-index | 0.14.26 |
 
@@ -93,7 +93,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| boto3 | 1.44.20 |
+| boto3 | 1.44.21 |
 | google-cloud-storage | 3.18.0 |
 | firebase-admin | 7.8.0 |
 | azure-storage-blob | 12.31.1 |
@@ -219,5 +219,5 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | anyio | 4.16.0 |
-| uvloop | 0.23.0 |
+| uvloop | 0.24.0 |
 

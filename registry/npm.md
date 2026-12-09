@@ -1,7 +1,7 @@
 # npm Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-08T09:22:04.087Z
+> Last updated: 2026-12-09T09:25:51.911Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -17,7 +17,7 @@ Latest stable versions of popular npm packages.
 | vue | 3.5.47 |
 | nuxt | 4.7.1 |
 | svelte | 5.60.2 |
-| @sveltejs/kit | 3.5.1 |
+| @sveltejs/kit | 3.5.2 |
 | angular | 1.8.3 |
 | @angular/core | 22.3.2 |
 | solid-js | 2.0.5 |
@@ -30,8 +30,8 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | react-native | 0.88.2 |
-| expo | 58.1.1 |
-| @expo/cli | 58.1.23 |
+| expo | 58.1.2 |
+| @expo/cli | 58.1.24 |
 | @react-navigation/native | 7.5.3 |
 
 ### Routing
@@ -73,13 +73,13 @@ Latest stable versions of popular npm packages.
 | tailwindcss | 4.3.5 |
 | styled-components | 6.7.0 |
 | @emotion/react | 11.14.0 |
-| sass | 1.108.2 |
+| sass | 1.109.0 |
 
 ### Animation
 
 | Package | Latest |
 |---------|--------|
-| framer-motion | 15.0.1 |
+| framer-motion | 15.0.2 |
 | gsap | 3.15.1 |
 | @react-spring/web | 10.1.2 |
 
@@ -132,11 +132,11 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | drizzle-orm | 0.45.4 |
-| prisma | 8.0.0-rc.40 |
+| prisma | 8.0.0-rc.42 |
 | @prisma/client | 7.10.1 |
 | typeorm | 1.1.4 |
 | knex | 3.3.0 |
-| mongoose | 9.13.2 |
+| mongoose | 9.13.3 |
 | sequelize | 6.37.8 |
 | ioredis | 6.1.1 |
 | pg | 8.23.1 |
@@ -154,7 +154,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| stripe | 23.2.0 |
+| stripe | 23.3.0 |
 | @stripe/stripe-js | 10.5.0 |
 | @stripe/react-stripe-js | 8.0.0 |
 
@@ -163,7 +163,7 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | firebase | 13.4.0 |
-| firebase-admin | 14.5.1 |
+| firebase-admin | 14.6.0 |
 | firebase-tools | 15.38.1 |
 | @supabase/supabase-js | 2.120.0 |
 
@@ -171,7 +171,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| @aws-sdk/client-s3 | 3.1186.0 |
+| @aws-sdk/client-s3 | 3.1187.0 |
 | @google-cloud/storage | 9.0.0 |
 | @azure/storage-blob | 12.34.0 |
 
@@ -182,9 +182,9 @@ Latest stable versions of popular npm packages.
 | openai | 7.71.0 |
 | @anthropic-ai/sdk | 1.18.0 |
 | @google/generative-ai | 0.24.1 |
-| ai | 7.1.1 |
-| langchain | 1.6.10 |
-| @langchain/core | 1.5.2 |
+| ai | 7.1.3 |
+| langchain | 1.6.11 |
+| @langchain/core | 1.5.3 |
 
 ### Testing
 
@@ -196,7 +196,7 @@ Latest stable versions of popular npm packages.
 | @testing-library/jest-dom | 8.0.0 |
 | playwright | 1.65.2 |
 | @playwright/test | 1.65.2 |
-| cypress | 16.5.0 |
+| cypress | 16.5.1 |
 | supertest | 7.3.2 |
 | puppeteer | 26.0.0 |
 | selenium-webdriver | 4.54.0 |
@@ -212,7 +212,7 @@ Latest stable versions of popular npm packages.
 | esbuild | 0.28.2 |
 | tsup | 9.0.0 |
 | turbo | 2.11.14 |
-| rollup | 4.70.0 |
+| rollup | 4.70.1 |
 | eslint | 10.16.0 |
 | prettier | 3.10.2 |
 | biome | 0.3.3 |
@@ -231,8 +231,8 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| nodemailer | 10.6.4 |
-| resend | 6.42.0 |
+| nodemailer | 10.6.5 |
+| resend | 6.43.0 |
 | @sendgrid/mail | 8.1.6 |
 
 ### File & Image
@@ -277,8 +277,8 @@ Latest stable versions of popular npm packages.
 | uuid | 14.0.3 |
 | nanoid | 6.0.2 |
 | semver | 7.8.6 |
-| glob | 15.0.2 |
-| minimatch | 11.0.11 |
+| glob | 15.0.3 |
+| minimatch | 11.0.12 |
 | dotenv | 18.0.10 |
 | commander | 15.1.0 |
 | inquirer | 15.0.0 |
@@ -302,6 +302,6 @@ Latest stable versions of popular npm packages.
 | bun | 1.4.5 |
 | tsx | 4.23.15 |
 | ts-node | 10.9.2 |
-| pnpm | 12.26.0 |
+| pnpm | 12.28.0 |
 | yarn | 1.22.22 |
 

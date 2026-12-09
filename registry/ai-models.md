@@ -1,7 +1,7 @@
 # AI Model IDs
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-08T09:22:04.088Z
+> Last updated: 2026-12-09T09:25:51.912Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -79,12 +79,12 @@ No API keys needed.
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| DeepSeek-V3.2 | `deepseek-ai/DeepSeek-V3.2` | ? params | 14.3M |
+| DeepSeek-V3.2 | `deepseek-ai/DeepSeek-V3.2` | ? params | 14.4M |
 | DeepSeek-R1 | `deepseek-ai/DeepSeek-R1` | ? params | 2.0M |
+| DeepSeek-V3 | `deepseek-ai/DeepSeek-V3` | ? params | 1.0M |
 | DeepSeek-V4-Flash-0731 | `deepseek-ai/DeepSeek-V4-Flash-0731` | ? params | 0.9M |
-| DeepSeek-V3 | `deepseek-ai/DeepSeek-V3` | ? params | 0.9M |
 | DeepSeek-V4-Flash | `deepseek-ai/DeepSeek-V4-Flash` | ? params | 0.7M |
-| DeepSeek-R1-Distill-Qwen-32B | `deepseek-ai/DeepSeek-R1-Distill-Qwen-32B` | ? params | 0.6M |
+| DeepSeek-R1-Distill-Qwen-32B | `deepseek-ai/DeepSeek-R1-Distill-Qwen-32B` | ? params | 0.7M |
 
 ### Qwen (Alibaba)
 
@@ -92,19 +92,19 @@ No API keys needed.
 |-------|----------------|------|-----------|
 | Qwen3-4B-Instruct-2507 | `Qwen/Qwen3-4B-Instruct-2507` | ? params | 17.1M |
 | Qwen3-14B | `Qwen/Qwen3-14B` | ? params | 12.7M |
-| Qwen3-0.6B | `Qwen/Qwen3-0.6B` | ? params | 12.2M |
+| Qwen3-0.6B | `Qwen/Qwen3-0.6B` | ? params | 12.1M |
 | Qwen2.5-7B-Instruct | `Qwen/Qwen2.5-7B-Instruct` | ? params | 5.4M |
 | Qwen3-8B | `Qwen/Qwen3-8B` | ? params | 5.3M |
-| Qwen3-Embedding-0.6B | `Qwen/Qwen3-Embedding-0.6B` | ? params | 5.0M |
-| Qwen3-32B | `Qwen/Qwen3-32B` | ? params | 4.3M |
-| Qwen2.5-1.5B-Instruct | `Qwen/Qwen2.5-1.5B-Instruct` | ? params | 4.0M |
+| Qwen3-Embedding-0.6B | `Qwen/Qwen3-Embedding-0.6B` | ? params | 4.9M |
+| Qwen3-32B | `Qwen/Qwen3-32B` | ? params | 4.4M |
+| Qwen2.5-1.5B-Instruct | `Qwen/Qwen2.5-1.5B-Instruct` | ? params | 3.9M |
 
 ### Mistral
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
 | Mistral-7B-Instruct-v0.2 | `mistralai/Mistral-7B-Instruct-v0.2` | ? params | 0.9M |
-| Mistral-7B-v0.1 | `mistralai/Mistral-7B-v0.1` | ? params | 0.3M |
+| Mistral-7B-v0.1 | `mistralai/Mistral-7B-v0.1` | ? params | 0.2M |
 | Mistral-7B-Instruct-v0.1 | `mistralai/Mistral-7B-Instruct-v0.1` | ? params | 0.1M |
 | Devstral-Small-2507_gguf | `mistralai/Devstral-Small-2507_gguf` | ? params | 0.0M |
 | Magistral-Small-2507-GGUF | `mistralai/Magistral-Small-2507-GGUF` | ? params | 0.0M |
@@ -137,17 +137,17 @@ No API keys needed.
 |-------|----------------|------|-----------|
 | Qwen3.6-35B-A3B-NVFP4 | `nvidia/Qwen3.6-35B-A3B-NVFP4` | ? params | 2.7M |
 | Gemma-4-26B-A4B-NVFP4 | `nvidia/Gemma-4-26B-A4B-NVFP4` | ? params | 1.7M |
-| NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4 | `nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4` | ? params | 0.7M |
 | NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4 | `nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4` | ? params | 0.7M |
+| NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4 | `nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4` | ? params | 0.7M |
 
 ### OpenAI (Open-weight)
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
 | gpt-oss-20b | `openai/gpt-oss-20b` | ? params | 5.6M |
-| gpt-oss-120b | `openai/gpt-oss-120b` | ? params | 2.0M |
+| gpt-oss-120b | `openai/gpt-oss-120b` | ? params | 1.9M |
 | gpt-oss-safeguard-20b | `openai/gpt-oss-safeguard-20b` | ? params | 0.1M |
 | gpt-oss-safeguard-120b | `openai/gpt-oss-safeguard-120b` | ? params | 0.0M |
 
 ---
-*Last updated: 2026-12-08 | Open models auto-fetched from HuggingFace*
+*Last updated: 2026-12-09 | Open models auto-fetched from HuggingFace*
