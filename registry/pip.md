@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-09T09:25:51.911Z
+> Last updated: 2026-12-10T09:25:43.677Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -69,14 +69,14 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | openai | 3.66.0 |
-| anthropic | 2.18.0 |
+| anthropic | 2.19.0 |
 | google-generativeai | 0.8.6 |
 | langchain | 1.5.3 |
-| langchain-core | 1.9.2 |
+| langchain-core | 1.9.3 |
 | transformers | 5.27.0 |
 | torch | 2.15.0 |
 | tensorflow | 2.22.0 |
-| scikit-learn | 1.9.1 |
+| scikit-learn | 1.10.0 |
 | huggingface-hub | 2.6.0 |
 | diffusers | 0.43.0 |
 | accelerate | 1.16.0 |
@@ -93,7 +93,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| boto3 | 1.44.21 |
+| boto3 | 1.44.22 |
 | google-cloud-storage | 3.18.0 |
 | firebase-admin | 7.8.0 |
 | azure-storage-blob | 12.31.1 |
@@ -166,7 +166,7 @@ Latest stable versions of popular Python packages.
 |---------|--------|
 | celery | 5.7.0 |
 | dramatiq | 2.2.1 |
-| rq | 3.0.1 |
+| rq | 3.1.0 |
 
 ### Image / Media
 
@@ -188,7 +188,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| spacy | 3.8.18 |
+| spacy | 3.8.21 |
 | nltk | 3.10.4 |
 
 ### GraphQL

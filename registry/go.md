@@ -1,7 +1,7 @@
 # Go Module Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-09T09:25:51.912Z
+> Last updated: 2026-12-10T09:25:43.677Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -18,7 +18,7 @@ Latest stable versions from proxy.golang.org.
 | pgx (Postgres) | `github.com/jackc/pgx/v5` | 5.13.0 |
 | MongoDB Driver | `go.mongodb.org/mongo-driver` | 1.17.10 |
 | go-redis | `github.com/redis/go-redis/v9` | 9.24.1 |
-| gRPC-Go | `google.golang.org/grpc` | 1.85.0 |
+| gRPC-Go | `google.golang.org/grpc` | 1.85.1 |
 | Protobuf-Go | `google.golang.org/protobuf` | 1.36.12 |
 | Zap Logger | `go.uber.org/zap` | 1.28.0 |
 | Logrus | `github.com/sirupsen/logrus` | 1.10.2 |
