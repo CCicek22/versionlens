@@ -1,7 +1,7 @@
 # npm Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-10T09:25:43.676Z
+> Last updated: 2026-12-11T09:25:02.773Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -21,7 +21,7 @@ Latest stable versions of popular npm packages.
 | angular | 1.8.3 |
 | @angular/core | 22.3.3 |
 | solid-js | 2.0.5 |
-| astro | 7.4.14 |
+| astro | 7.5.0 |
 | remix | 3.4.0 |
 | gatsby | 5.16.1 |
 
@@ -61,7 +61,7 @@ Latest stable versions of popular npm packages.
 |---------|--------|
 | @mui/material | 9.6.0 |
 | @chakra-ui/react | 3.38.0 |
-| @mantine/core | 9.9.0 |
+| @mantine/core | 9.9.1 |
 | @radix-ui/react-dialog | 1.3.4 |
 | @headlessui/react | 2.2.10 |
 | antd | 6.7.3 |
@@ -105,18 +105,18 @@ Latest stable versions of popular npm packages.
 | nest | 0.1.6 |
 | @nestjs/core | 12.6.3 |
 | trpc | 0.11.3 |
-| @trpc/server | 11.36.9 |
-| @trpc/client | 11.36.9 |
+| @trpc/server | 11.36.11 |
+| @trpc/client | 11.36.11 |
 | axios | 1.22.0 |
 | ky | 2.3.0 |
-| got | 16.3.0 |
+| got | 16.3.1 |
 
 ### GraphQL
 
 | Package | Latest |
 |---------|--------|
-| @apollo/client | 4.3.9 |
-| @apollo/server | 5.5.4 |
+| @apollo/client | 4.3.10 |
+| @apollo/server | 6.0.0 |
 | graphql | 17.1.0 |
 | urql | 5.0.5 |
 
@@ -171,7 +171,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| @aws-sdk/client-s3 | 3.1188.0 |
+| @aws-sdk/client-s3 | 3.1189.0 |
 | @google-cloud/storage | 9.0.0 |
 | @azure/storage-blob | 12.34.0 |
 
@@ -180,7 +180,7 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | openai | 7.72.0 |
-| @anthropic-ai/sdk | 1.19.0 |
+| @anthropic-ai/sdk | 1.20.0 |
 | @google/generative-ai | 0.24.1 |
 | ai | 7.1.4 |
 | langchain | 1.6.11 |
@@ -194,13 +194,13 @@ Latest stable versions of popular npm packages.
 | jest | 30.5.2 |
 | @testing-library/react | 16.3.3 |
 | @testing-library/jest-dom | 8.0.0 |
-| playwright | 1.65.2 |
-| @playwright/test | 1.65.2 |
+| playwright | 1.66.0 |
+| @playwright/test | 1.66.0 |
 | cypress | 16.5.1 |
 | supertest | 7.3.2 |
 | puppeteer | 26.1.0 |
-| selenium-webdriver | 4.54.0 |
-| @storybook/react | 11.0.3 |
+| selenium-webdriver | 4.55.0 |
+| @storybook/react | 11.0.4 |
 
 ### Build & Dev Tools
 
@@ -232,7 +232,7 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | nodemailer | 10.6.6 |
-| resend | 6.43.1 |
+| resend | 6.43.2 |
 | @sendgrid/mail | 8.1.6 |
 
 ### File & Image
@@ -254,7 +254,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| i18next | 27.2.11 |
+| i18next | 27.2.12 |
 | react-i18next | 18.0.3 |
 
 ### Markdown / Content
@@ -302,6 +302,6 @@ Latest stable versions of popular npm packages.
 | bun | 1.4.5 |
 | tsx | 4.23.15 |
 | ts-node | 10.9.2 |
-| pnpm | 12.28.0 |
+| pnpm | 12.29.0 |
 | yarn | 1.22.22 |
 

@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-10T09:25:43.677Z
+> Last updated: 2026-12-11T09:25:02.774Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -11,7 +11,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| fastapi | 0.166.0 |
+| fastapi | 0.167.0 |
 | uvicorn | 0.56.0 |
 | flask | 3.1.3 |
 | django | 6.1.4 |
@@ -69,15 +69,15 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | openai | 3.66.0 |
-| anthropic | 2.19.0 |
+| anthropic | 2.20.0 |
 | google-generativeai | 0.8.6 |
-| langchain | 1.5.3 |
-| langchain-core | 1.9.3 |
+| langchain | 1.6.0 |
+| langchain-core | 1.9.4 |
 | transformers | 5.27.0 |
 | torch | 2.15.0 |
 | tensorflow | 2.22.0 |
 | scikit-learn | 1.10.0 |
-| huggingface-hub | 2.6.0 |
+| huggingface-hub | 2.7.0 |
 | diffusers | 0.43.0 |
 | accelerate | 1.16.0 |
 
@@ -93,8 +93,8 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| boto3 | 1.44.22 |
-| google-cloud-storage | 3.18.0 |
+| boto3 | 1.44.23 |
+| google-cloud-storage | 3.18.1 |
 | firebase-admin | 7.8.0 |
 | azure-storage-blob | 12.31.1 |
 
@@ -107,10 +107,10 @@ Latest stable versions of popular Python packages.
 | pytest-cov | 7.1.0 |
 | coverage | 7.18.0 |
 | mypy | 2.4.1 |
-| ruff | 0.17.6 |
+| ruff | 0.17.7 |
 | pyright | 1.1.414 |
-| selenium | 4.54.0 |
-| playwright | 1.65.3 |
+| selenium | 4.55.0 |
+| playwright | 1.66.0 |
 | locust | 2.48.0 |
 
 ### CLI & Utils
@@ -147,7 +147,7 @@ Latest stable versions of popular Python packages.
 | psycopg2-binary | 2.9.13 |
 | asyncpg | 0.32.0 |
 | redis | 8.2.0 |
-| pymongo | 4.20.2 |
+| pymongo | 4.20.3 |
 | pymysql | 1.2.4 |
 | motor | 3.7.1 |
 

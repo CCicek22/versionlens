@@ -1,7 +1,7 @@
 # Rust Crate Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-10T09:25:43.677Z
+> Last updated: 2026-12-11T09:25:02.774Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -27,7 +27,7 @@ Latest stable versions from crates.io.
 | sqlx | 0.9.1 |
 | diesel | 2.4.1 |
 | sea-orm | 2.0.4 |
-| rusqlite | 0.43.0 |
+| rusqlite | 0.44.0 |
 | redis | 2.0.0-rc.5 |
 | deadpool-redis | 0.23.1 |
 | clap | 4.6.10 |
@@ -46,7 +46,7 @@ Latest stable versions from crates.io.
 | futures | 0.3.34 |
 | rayon | 1.12.0 |
 | crossbeam | 0.8.5 |
-| tonic | 0.14.9 |
+| tonic | 0.14.10 |
 | prost | 0.14.6 |
 | tower | 0.5.3 |
 | tower-http | 0.7.1 |
