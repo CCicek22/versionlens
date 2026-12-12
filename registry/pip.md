@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-11T09:25:02.774Z
+> Last updated: 2026-12-12T09:23:08.893Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -11,7 +11,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| fastapi | 0.167.0 |
+| fastapi | 0.168.0 |
 | uvicorn | 0.56.0 |
 | flask | 3.1.3 |
 | django | 6.1.4 |
@@ -68,12 +68,12 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| openai | 3.66.0 |
+| openai | 3.68.0 |
 | anthropic | 2.20.0 |
 | google-generativeai | 0.8.6 |
 | langchain | 1.6.0 |
 | langchain-core | 1.9.4 |
-| transformers | 5.27.0 |
+| transformers | 5.27.1 |
 | torch | 2.15.0 |
 | tensorflow | 2.22.0 |
 | scikit-learn | 1.10.0 |
@@ -85,7 +85,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| crewai | 1.15.51 |
+| crewai | 1.15.52 |
 | autogen | 0.14.1 |
 | llama-index | 0.14.26 |
 
@@ -155,7 +155,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| qdrant-client | 1.20.0 |
+| qdrant-client | 1.20.1 |
 | pinecone-client | 6.0.0 |
 | chromadb | 1.5.9 |
 | weaviate-client | 4.25.1 |
