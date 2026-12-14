@@ -1,7 +1,7 @@
 # AI Model IDs
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-13T09:23:18.704Z
+> Last updated: 2026-12-14T09:29:30.168Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -66,14 +66,14 @@ No API keys needed.
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| Llama-3.1-8B-Instruct | `meta-llama/Llama-3.1-8B-Instruct` | ? params | 3.5M |
+| Llama-3.1-8B-Instruct | `meta-llama/Llama-3.1-8B-Instruct` | ? params | 3.4M |
 | Llama-3.2-1B-Instruct | `meta-llama/Llama-3.2-1B-Instruct` | ? params | 1.5M |
 | Llama-3.2-3B-Instruct | `meta-llama/Llama-3.2-3B-Instruct` | ? params | 0.6M |
 | Meta-Llama-3-8B-Instruct | `meta-llama/Meta-Llama-3-8B-Instruct` | ? params | 0.6M |
 | Llama-3.2-1B | `meta-llama/Llama-3.2-1B` | ? params | 0.5M |
 | Llama-3.1-405B-FP8 | `meta-llama/Llama-3.1-405B-FP8` | ? params | 0.4M |
 | Llama-3.1-8B | `meta-llama/Llama-3.1-8B` | ? params | 0.4M |
-| Llama-3.3-70B-Instruct | `meta-llama/Llama-3.3-70B-Instruct` | ? params | 0.4M |
+| Llama-3.1-70B-Instruct | `meta-llama/Llama-3.1-70B-Instruct` | ? params | 0.4M |
 
 ### DeepSeek
 
@@ -94,10 +94,10 @@ No API keys needed.
 | Qwen3-14B | `Qwen/Qwen3-14B` | ? params | 12.7M |
 | Qwen3-0.6B | `Qwen/Qwen3-0.6B` | ? params | 11.8M |
 | Qwen3-8B | `Qwen/Qwen3-8B` | ? params | 5.3M |
-| Qwen2.5-7B-Instruct | `Qwen/Qwen2.5-7B-Instruct` | ? params | 5.0M |
-| Qwen3-Embedding-0.6B | `Qwen/Qwen3-Embedding-0.6B` | ? params | 4.8M |
+| Qwen2.5-7B-Instruct | `Qwen/Qwen2.5-7B-Instruct` | ? params | 4.9M |
+| Qwen3-Embedding-0.6B | `Qwen/Qwen3-Embedding-0.6B` | ? params | 4.9M |
 | Qwen3-32B | `Qwen/Qwen3-32B` | ? params | 4.4M |
-| Qwen2.5-1.5B-Instruct | `Qwen/Qwen2.5-1.5B-Instruct` | ? params | 3.6M |
+| Qwen2.5-1.5B-Instruct | `Qwen/Qwen2.5-1.5B-Instruct` | ? params | 3.5M |
 
 ### Mistral
 
@@ -105,7 +105,7 @@ No API keys needed.
 |-------|----------------|------|-----------|
 | Mistral-7B-Instruct-v0.2 | `mistralai/Mistral-7B-Instruct-v0.2` | ? params | 0.9M |
 | Mistral-7B-v0.1 | `mistralai/Mistral-7B-v0.1` | ? params | 0.2M |
-| Mistral-7B-Instruct-v0.1 | `mistralai/Mistral-7B-Instruct-v0.1` | ? params | 0.1M |
+| Mistral-7B-Instruct-v0.1 | `mistralai/Mistral-7B-Instruct-v0.1` | ? params | 0.2M |
 | Devstral-Small-2507_gguf | `mistralai/Devstral-Small-2507_gguf` | ? params | 0.0M |
 | Magistral-Small-2507-GGUF | `mistralai/Magistral-Small-2507-GGUF` | ? params | 0.0M |
 
@@ -124,18 +124,18 @@ No API keys needed.
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| Phi-3-mini-4k-instruct | `microsoft/Phi-3-mini-4k-instruct` | ? params | 0.3M |
 | Phi-4-mini-instruct | `microsoft/Phi-4-mini-instruct` | ? params | 0.3M |
+| Phi-3-mini-4k-instruct | `microsoft/Phi-3-mini-4k-instruct` | ? params | 0.3M |
 | Phi-3.5-vision-instruct | `microsoft/Phi-3.5-vision-instruct` | ? params | 0.3M |
 | phi-4 | `microsoft/phi-4` | ? params | 0.2M |
 | phi-2 | `microsoft/phi-2` | ? params | 0.2M |
-| Phi-3-mini-128k-instruct | `microsoft/Phi-3-mini-128k-instruct` | ? params | 0.2M |
+| Phi-3-mini-128k-instruct | `microsoft/Phi-3-mini-128k-instruct` | ? params | 0.1M |
 
 ### NVIDIA
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| Qwen3.6-35B-A3B-NVFP4 | `nvidia/Qwen3.6-35B-A3B-NVFP4` | ? params | 2.4M |
+| Qwen3.6-35B-A3B-NVFP4 | `nvidia/Qwen3.6-35B-A3B-NVFP4` | ? params | 2.3M |
 | Gemma-4-26B-A4B-NVFP4 | `nvidia/Gemma-4-26B-A4B-NVFP4` | ? params | 1.6M |
 | NVIDIA-Nemotron-3-Super-120B-A12B-BF16 | `nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16` | ? params | 0.7M |
 | NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4 | `nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4` | ? params | 0.7M |
@@ -150,4 +150,4 @@ No API keys needed.
 | gpt-oss-safeguard-120b | `openai/gpt-oss-safeguard-120b` | ? params | 0.0M |
 
 ---
-*Last updated: 2026-12-13 | Open models auto-fetched from HuggingFace*
+*Last updated: 2026-12-14 | Open models auto-fetched from HuggingFace*

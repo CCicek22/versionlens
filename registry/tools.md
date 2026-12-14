@@ -1,7 +1,7 @@
 # CLI Tools & GitHub Releases
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-13T09:23:18.704Z
+> Last updated: 2026-12-14T09:29:30.168Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 

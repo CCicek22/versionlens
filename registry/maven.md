@@ -1,7 +1,7 @@
 # Java / Kotlin (Maven) Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-13T09:23:18.703Z
+> Last updated: 2026-12-14T09:29:30.168Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -50,7 +50,7 @@ Latest stable versions from Maven Central.
 
 | Package | Maven ID | Latest |
 |---------|----------|--------|
-| Jackson | `com.fasterxml.jackson.core:jackson-databind` | 2.23.0 |
+| Jackson | `com.fasterxml.jackson.core:jackson-databind` | 2.23.1 |
 | Gson | `com.google.code.gson:gson` | 2.15.0 |
 
 ### HTTP
@@ -138,7 +138,7 @@ Latest stable versions from Maven Central.
 
 | Package | Maven ID | Latest |
 |---------|----------|--------|
-| SpringDoc OpenAPI | `org.springdoc:springdoc-openapi-starter-webmvc-ui` | 3.2.1 |
+| SpringDoc OpenAPI | `org.springdoc:springdoc-openapi-starter-webmvc-ui` | 3.3.0 |
 
 ### Validation
 

@@ -1,7 +1,7 @@
 # npm Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-13T09:23:18.702Z
+> Last updated: 2026-12-14T09:29:30.167Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -64,7 +64,7 @@ Latest stable versions of popular npm packages.
 | @mantine/core | 9.9.1 |
 | @radix-ui/react-dialog | 1.3.4 |
 | @headlessui/react | 2.2.10 |
-| antd | 6.7.3 |
+| antd | 6.7.4 |
 
 ### Styling
 
@@ -91,7 +91,7 @@ Latest stable versions of popular npm packages.
 | yup | 1.7.1 |
 | joi | 18.3.2 |
 | react-hook-form | 7.93.0 |
-| @hookform/resolvers | 7.0.15 |
+| @hookform/resolvers | 7.0.16 |
 | valibot | 1.6.0 |
 
 ### API & Server
@@ -100,16 +100,16 @@ Latest stable versions of popular npm packages.
 |---------|--------|
 | express | 5.3.0 |
 | fastify | 5.12.9 |
-| hono | 5.0.2 |
+| hono | 5.0.3 |
 | koa | 3.3.0 |
 | nest | 0.1.6 |
 | @nestjs/core | 12.6.3 |
 | trpc | 0.11.3 |
-| @trpc/server | 11.36.14 |
-| @trpc/client | 11.36.14 |
+| @trpc/server | 11.36.15 |
+| @trpc/client | 11.36.15 |
 | axios | 1.22.0 |
 | ky | 2.3.0 |
-| got | 16.3.1 |
+| got | 16.3.2 |
 
 ### GraphQL
 
@@ -207,14 +207,14 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | typescript | 7.0.2 |
-| vite | 8.4.2 |
+| vite | 8.4.3 |
 | webpack | 5.113.0 |
 | esbuild | 0.28.2 |
 | tsup | 9.0.0 |
 | turbo | 2.11.14 |
-| rollup | 4.70.2 |
+| rollup | 4.71.0 |
 | eslint | 10.17.0 |
-| prettier | 3.10.2 |
+| prettier | 3.10.3 |
 | biome | 0.3.3 |
 | oxlint | 1.97.0 |
 
@@ -231,7 +231,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| nodemailer | 10.6.6 |
+| nodemailer | 10.6.7 |
 | resend | 6.44.0 |
 | @sendgrid/mail | 8.1.6 |
 
@@ -241,7 +241,7 @@ Latest stable versions of popular npm packages.
 |---------|--------|
 | multer | 2.5.0 |
 | sharp | 0.35.6 |
-| jimp | 2.3.0 |
+| jimp | 2.3.1 |
 
 ### Queue & Jobs
 
@@ -281,7 +281,7 @@ Latest stable versions of popular npm packages.
 | minimatch | 11.0.13 |
 | dotenv | 18.0.10 |
 | commander | 15.1.0 |
-| inquirer | 15.0.0 |
+| inquirer | 16.0.0 |
 | chalk | 6.0.1 |
 | ora | 10.0.0 |
 | zx | 8.8.5 |
