@@ -1,7 +1,7 @@
 # CLI Tools & GitHub Releases
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-14T09:29:30.168Z
+> Last updated: 2026-12-15T09:25:53.210Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -16,7 +16,7 @@ Latest versions of popular developer tools.
 | GitHub CLI (gh) | 2.107.0 | cli/cli |
 | Vercel CLI | 2.11.13 | vercel/vercel |
 | Supabase CLI | 3.6.0 | supabase/cli |
-| Firebase CLI | 15.39.0 | firebase/firebase-tools |
+| Firebase CLI | 15.40.0 | firebase/firebase-tools |
 | Netlify CLI | 27.29.0 | netlify/cli |
 | Terraform | 1.17.3 | hashicorp/terraform |
 | Kubernetes | 1.37.4 | kubernetes/kubernetes |

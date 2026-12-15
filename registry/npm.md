@@ -1,7 +1,7 @@
 # npm Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-14T09:29:30.167Z
+> Last updated: 2026-12-15T09:25:53.208Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -16,8 +16,8 @@ Latest stable versions of popular npm packages.
 | next | 16.5.1 |
 | vue | 3.5.47 |
 | nuxt | 4.7.1 |
-| svelte | 5.61.0 |
-| @sveltejs/kit | 3.5.2 |
+| svelte | 5.61.1 |
+| @sveltejs/kit | 3.5.3 |
 | angular | 1.8.3 |
 | @angular/core | 22.3.3 |
 | solid-js | 2.0.5 |
@@ -91,7 +91,7 @@ Latest stable versions of popular npm packages.
 | yup | 1.7.1 |
 | joi | 18.3.2 |
 | react-hook-form | 7.93.0 |
-| @hookform/resolvers | 7.0.16 |
+| @hookform/resolvers | 7.0.20 |
 | valibot | 1.6.0 |
 
 ### API & Server
@@ -103,7 +103,7 @@ Latest stable versions of popular npm packages.
 | hono | 5.0.3 |
 | koa | 3.3.0 |
 | nest | 0.1.6 |
-| @nestjs/core | 12.6.3 |
+| @nestjs/core | 12.7.0 |
 | trpc | 0.11.3 |
 | @trpc/server | 11.36.15 |
 | @trpc/client | 11.36.15 |
@@ -136,9 +136,9 @@ Latest stable versions of popular npm packages.
 | @prisma/client | 7.10.1 |
 | typeorm | 1.1.4 |
 | knex | 3.3.0 |
-| mongoose | 9.13.4 |
+| mongoose | 9.13.5 |
 | sequelize | 6.37.8 |
-| ioredis | 6.1.1 |
+| ioredis | 6.2.0 |
 | pg | 8.23.1 |
 
 ### Auth
@@ -162,29 +162,29 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| firebase | 13.5.0 |
+| firebase | 13.5.1 |
 | firebase-admin | 14.6.0 |
-| firebase-tools | 15.39.0 |
+| firebase-tools | 15.40.0 |
 | @supabase/supabase-js | 2.120.0 |
 
 ### Cloud SDKs
 
 | Package | Latest |
 |---------|--------|
-| @aws-sdk/client-s3 | 3.1189.0 |
-| @google-cloud/storage | 9.0.0 |
+| @aws-sdk/client-s3 | 3.1190.0 |
+| @google-cloud/storage | 9.1.0 |
 | @azure/storage-blob | 12.34.0 |
 
 ### AI SDKs
 
 | Package | Latest |
 |---------|--------|
-| openai | 7.74.0 |
-| @anthropic-ai/sdk | 1.20.0 |
+| openai | 7.74.1 |
+| @anthropic-ai/sdk | 1.21.0 |
 | @google/generative-ai | 0.24.1 |
 | ai | 7.1.5 |
-| langchain | 1.6.11 |
-| @langchain/core | 1.5.4 |
+| langchain | 1.6.12 |
+| @langchain/core | 1.5.5 |
 
 ### Testing
 
@@ -216,7 +216,7 @@ Latest stable versions of popular npm packages.
 | eslint | 10.17.0 |
 | prettier | 3.10.3 |
 | biome | 0.3.3 |
-| oxlint | 1.97.0 |
+| oxlint | 1.98.0 |
 
 ### Bundlers & Config
 
@@ -232,7 +232,7 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | nodemailer | 10.6.7 |
-| resend | 6.44.0 |
+| resend | 6.45.0 |
 | @sendgrid/mail | 8.1.6 |
 
 ### File & Image
@@ -254,14 +254,14 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| i18next | 27.2.12 |
+| i18next | 27.2.13 |
 | react-i18next | 18.0.3 |
 
 ### Markdown / Content
 
 | Package | Latest |
 |---------|--------|
-| marked | 18.4.1 |
+| marked | 18.4.2 |
 | remark | 15.0.1 |
 | mdx | 0.3.1 |
 
@@ -277,7 +277,7 @@ Latest stable versions of popular npm packages.
 | uuid | 14.0.3 |
 | nanoid | 6.0.2 |
 | semver | 7.8.6 |
-| glob | 15.0.3 |
+| glob | 15.0.5 |
 | minimatch | 11.0.13 |
 | dotenv | 18.0.10 |
 | commander | 15.1.0 |

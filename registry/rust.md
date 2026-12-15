@@ -1,7 +1,7 @@
 # Rust Crate Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-14T09:29:30.168Z
+> Last updated: 2026-12-15T09:25:53.209Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -35,8 +35,8 @@ Latest stable versions from crates.io.
 | anyhow | 1.0.105 |
 | thiserror | 2.0.21 |
 | color-eyre | 0.6.5 |
-| tracing | 0.1.44 |
-| tracing-subscriber | 0.3.23 |
+| tracing | 0.1.45 |
+| tracing-subscriber | 0.3.24 |
 | log | 0.4.35 |
 | env_logger | 0.11.13 |
 | rand | 0.10.5 |
