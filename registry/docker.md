@@ -1,7 +1,7 @@
 # Docker Image Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-15T09:25:53.210Z
+> Last updated: 2026-12-16T09:20:17.025Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -26,12 +26,12 @@ Shows 3 variants: slim (smallest), alpine (minimal), debian (full).
 | httpd | 2.4.72 | - | 2.4.72-alpine | 2.4.72-trixie |
 | traefik | 3.8.2 | - | - | - |
 | haproxy | 3.5.0 | - | 3.5.0-alpine | 3.5.0-trixie |
-| rabbitmq | 4.4.1 | - | 4.4.1-alpine | - |
+| rabbitmq | 4.4.2 | - | 4.4.2-alpine | - |
 | memcached | 1.6.47 | - | 1.6.47-alpine | 1.6.47-trixie |
 | elasticsearch | 9.6.0 | - | - | - |
 | ubuntu | 26.10 | - | - | - |
 | debian | 13.8 | 13.8-slim | - | - |
-| alpine | 3.25.0 | - | - | - |
+| alpine | 3.25.1 | - | - | - |
 | grafana/grafana | 13.4.0 | 13.4.0-slim | - | - |
 | prom/prometheus | 3.17.0 | - | - | - |
 | influxdb | latest | - | - | - |

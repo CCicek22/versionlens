@@ -1,7 +1,7 @@
 # Rust Crate Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-15T09:25:53.209Z
+> Last updated: 2026-12-16T09:20:17.025Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -46,7 +46,7 @@ Latest stable versions from crates.io.
 | futures | 0.3.34 |
 | rayon | 1.12.0 |
 | crossbeam | 0.8.5 |
-| tonic | 0.14.10 |
+| tonic | 0.14.11 |
 | prost | 0.14.6 |
 | tower | 0.5.3 |
 | tower-http | 0.7.1 |

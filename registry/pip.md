@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-15T09:25:53.209Z
+> Last updated: 2026-12-16T09:20:17.024Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -68,7 +68,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| openai | 3.69.1 |
+| openai | 3.71.0 |
 | anthropic | 2.21.0 |
 | google-generativeai | 0.8.6 |
 | langchain | 1.7.0 |
@@ -93,7 +93,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| boto3 | 1.45.0 |
+| boto3 | 1.45.1 |
 | google-cloud-storage | 3.18.1 |
 | firebase-admin | 7.8.0 |
 | azure-storage-blob | 12.31.1 |
@@ -123,7 +123,7 @@ Latest stable versions of popular Python packages.
 | pyyaml | 6.0.5 |
 | python-dotenv | 1.2.4 |
 | argparse | 1.4.0 |
-| tqdm | 4.70.1 |
+| tqdm | 4.70.2 |
 
 ### Auth & Crypto
 
