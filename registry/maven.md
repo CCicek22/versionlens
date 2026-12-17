@@ -1,7 +1,7 @@
 # Java / Kotlin (Maven) Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-16T09:20:17.024Z
+> Last updated: 2026-12-17T09:19:34.025Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -43,7 +43,7 @@ Latest stable versions from Maven Central.
 |---------|----------|--------|
 | Hibernate ORM | `org.hibernate.orm:hibernate-core` | 7.4.18.Final |
 | MyBatis | `org.mybatis:mybatis` | 3.6.0 |
-| Flyway | `org.flywaydb:flyway-core` | 13.14.0 |
+| Flyway | `org.flywaydb:flyway-core` | 13.15.0 |
 | Liquibase | `org.liquibase:liquibase-core` | 5.0.5 |
 
 ### JSON
@@ -114,7 +114,7 @@ Latest stable versions from Maven Central.
 
 | Package | Maven ID | Latest |
 |---------|----------|--------|
-| Apache HttpClient 5 | `org.apache.httpcomponents.client5:httpclient5` | 5.6.6 |
+| Apache HttpClient 5 | `org.apache.httpcomponents.client5:httpclient5` | 5.7 |
 
 ### Security
 
