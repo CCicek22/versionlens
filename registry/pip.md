@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-17T09:19:34.024Z
+> Last updated: 2026-12-18T09:20:17.458Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -11,7 +11,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| fastapi | 0.168.1 |
+| fastapi | 0.168.3 |
 | uvicorn | 0.58.0 |
 | flask | 3.1.3 |
 | django | 6.1.4 |
@@ -68,16 +68,16 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| openai | 3.72.0 |
+| openai | 3.73.0 |
 | anthropic | 2.22.0 |
 | google-generativeai | 0.8.6 |
 | langchain | 1.7.0 |
 | langchain-core | 1.9.5 |
 | transformers | 5.27.1 |
-| torch | 2.15.0 |
+| torch | 2.16.0 |
 | tensorflow | 2.22.0 |
 | scikit-learn | 1.10.0 |
-| huggingface-hub | 2.7.0 |
+| huggingface-hub | 2.8.0 |
 | diffusers | 0.43.0 |
 | accelerate | 1.16.0 |
 
@@ -93,7 +93,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| boto3 | 1.45.2 |
+| boto3 | 1.45.3 |
 | google-cloud-storage | 3.18.2 |
 | firebase-admin | 7.8.0 |
 | azure-storage-blob | 12.31.1 |
@@ -107,7 +107,7 @@ Latest stable versions of popular Python packages.
 | pytest-cov | 7.1.0 |
 | coverage | 7.18.0 |
 | mypy | 2.5.0 |
-| ruff | 0.17.7 |
+| ruff | 0.17.8 |
 | pyright | 1.1.414 |
 | selenium | 4.55.0 |
 | playwright | 1.66.0 |
@@ -138,7 +138,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| stripe | 17.1.0 |
+| stripe | 17.2.0 |
 
 ### Database Drivers
 
@@ -196,7 +196,7 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | graphene | 3.4.3 |
-| strawberry-graphql | 0.346.1 |
+| strawberry-graphql | 0.347.0 |
 
 ### Config / Env
 

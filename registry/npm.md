@@ -1,7 +1,7 @@
 # npm Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-17T09:19:34.023Z
+> Last updated: 2026-12-18T09:20:17.457Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -14,12 +14,12 @@ Latest stable versions of popular npm packages.
 | react | 19.3.1 |
 | react-dom | 19.3.1 |
 | next | 16.5.3 |
-| vue | 3.5.47 |
+| vue | 3.5.48 |
 | nuxt | 4.7.1 |
 | svelte | 5.61.1 |
 | @sveltejs/kit | 3.5.3 |
 | angular | 1.8.3 |
-| @angular/core | 22.3.3 |
+| @angular/core | 22.3.4 |
 | solid-js | 2.0.5 |
 | astro | 7.5.2 |
 | remix | 3.5.0 |
@@ -45,7 +45,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| @tanstack/react-query | 5.108.7 |
+| @tanstack/react-query | 5.108.8 |
 | @tanstack/react-table | 9.3.1 |
 | zustand | 5.1.0 |
 | jotai | 3.1.0 |
@@ -62,7 +62,7 @@ Latest stable versions of popular npm packages.
 | @mui/material | 9.6.0 |
 | @chakra-ui/react | 3.38.0 |
 | @mantine/core | 9.9.1 |
-| @radix-ui/react-dialog | 1.3.5 |
+| @radix-ui/react-dialog | 1.3.6 |
 | @headlessui/react | 2.2.10 |
 | antd | 6.7.4 |
 
@@ -103,10 +103,10 @@ Latest stable versions of popular npm packages.
 | hono | 5.0.3 |
 | koa | 3.3.1 |
 | nest | 0.1.6 |
-| @nestjs/core | 12.7.2 |
+| @nestjs/core | 12.7.3 |
 | trpc | 0.11.3 |
-| @trpc/server | 11.36.15 |
-| @trpc/client | 11.36.15 |
+| @trpc/server | 11.37.1 |
+| @trpc/client | 11.37.1 |
 | axios | 1.22.0 |
 | ky | 2.3.0 |
 | got | 16.3.2 |
@@ -116,7 +116,7 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | @apollo/client | 4.3.11 |
-| @apollo/server | 6.0.0 |
+| @apollo/server | 6.0.1 |
 | graphql | 17.1.0 |
 | urql | 5.0.5 |
 
@@ -132,7 +132,7 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | drizzle-orm | 0.45.4 |
-| prisma | 8.0.0-rc.43 |
+| prisma | 8.0.0-rc.45 |
 | @prisma/client | 7.10.1 |
 | typeorm | 1.1.4 |
 | knex | 3.3.0 |
@@ -154,7 +154,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| stripe | 23.3.0 |
+| stripe | 23.4.0 |
 | @stripe/stripe-js | 10.5.1 |
 | @stripe/react-stripe-js | 8.0.1 |
 
@@ -164,14 +164,14 @@ Latest stable versions of popular npm packages.
 |---------|--------|
 | firebase | 13.5.1 |
 | firebase-admin | 14.7.0 |
-| firebase-tools | 16.0.0 |
+| firebase-tools | 16.0.1 |
 | @supabase/supabase-js | 2.120.1 |
 
 ### Cloud SDKs
 
 | Package | Latest |
 |---------|--------|
-| @aws-sdk/client-s3 | 3.1192.0 |
+| @aws-sdk/client-s3 | 3.1193.0 |
 | @google-cloud/storage | 9.1.0 |
 | @azure/storage-blob | 12.34.0 |
 
@@ -182,7 +182,7 @@ Latest stable versions of popular npm packages.
 | openai | 7.77.0 |
 | @anthropic-ai/sdk | 1.22.0 |
 | @google/generative-ai | 0.24.1 |
-| ai | 7.1.10 |
+| ai | 7.1.14 |
 | langchain | 1.6.12 |
 | @langchain/core | 1.5.6 |
 
@@ -194,11 +194,11 @@ Latest stable versions of popular npm packages.
 | jest | 30.5.2 |
 | @testing-library/react | 16.3.3 |
 | @testing-library/jest-dom | 8.0.0 |
-| playwright | 1.66.0 |
-| @playwright/test | 1.66.0 |
+| playwright | 1.66.1 |
+| @playwright/test | 1.66.1 |
 | cypress | 16.6.0 |
 | supertest | 7.3.2 |
-| puppeteer | 26.2.0 |
+| puppeteer | 26.3.0 |
 | selenium-webdriver | 4.55.0 |
 | @storybook/react | 11.0.7 |
 
@@ -206,13 +206,13 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| typescript | 7.0.2 |
+| typescript | 7.1.2 |
 | vite | 8.4.4 |
-| webpack | 5.113.0 |
+| webpack | 5.114.0 |
 | esbuild | 0.28.2 |
 | tsup | 9.0.0 |
 | turbo | 2.11.17 |
-| rollup | 5.0.1 |
+| rollup | 5.0.2 |
 | eslint | 10.17.0 |
 | prettier | 3.10.3 |
 | biome | 0.3.3 |
@@ -232,7 +232,7 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | nodemailer | 10.6.7 |
-| resend | 6.47.0 |
+| resend | 6.48.0 |
 | @sendgrid/mail | 8.1.6 |
 
 ### File & Image
@@ -247,14 +247,14 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| bullmq | 6.7.15 |
+| bullmq | 6.7.16 |
 | bee-queue | 2.0.0 |
 
 ### i18n
 
 | Package | Latest |
 |---------|--------|
-| i18next | 27.2.13 |
+| i18next | 27.2.14 |
 | react-i18next | 18.0.3 |
 
 ### Markdown / Content
@@ -277,11 +277,11 @@ Latest stable versions of popular npm packages.
 | uuid | 14.0.3 |
 | nanoid | 6.0.2 |
 | semver | 7.8.6 |
-| glob | 15.0.5 |
-| minimatch | 11.0.13 |
+| glob | 15.0.8 |
+| minimatch | 11.0.18 |
 | dotenv | 18.0.10 |
 | commander | 15.1.0 |
-| inquirer | 16.0.0 |
+| inquirer | 16.0.1 |
 | chalk | 6.0.1 |
 | ora | 10.0.0 |
 | zx | 8.8.5 |

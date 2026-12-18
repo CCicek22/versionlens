@@ -1,7 +1,7 @@
 # Java / Kotlin (Maven) Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-17T09:19:34.025Z
+> Last updated: 2026-12-18T09:20:17.458Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -11,18 +11,18 @@ Latest stable versions from Maven Central.
 
 | Package | Maven ID | Latest |
 |---------|----------|--------|
-| Spring Boot | `org.springframework.boot:spring-boot-starter` | 4.2.0 |
-| Spring Boot Web | `org.springframework.boot:spring-boot-starter-web` | 4.2.0 |
-| Spring Data JPA | `org.springframework.boot:spring-boot-starter-data-jpa` | 4.2.0 |
-| Spring Security | `org.springframework.boot:spring-boot-starter-security` | 4.2.0 |
-| Spring Boot Test | `org.springframework.boot:spring-boot-starter-test` | 4.2.0 |
+| Spring Boot | `org.springframework.boot:spring-boot-starter` | 4.2.1 |
+| Spring Boot Web | `org.springframework.boot:spring-boot-starter-web` | 4.2.1 |
+| Spring Data JPA | `org.springframework.boot:spring-boot-starter-data-jpa` | 4.2.1 |
+| Spring Security | `org.springframework.boot:spring-boot-starter-security` | 4.2.1 |
+| Spring Boot Test | `org.springframework.boot:spring-boot-starter-test` | 4.2.1 |
 
 ### Spring Framework
 
 | Package | Maven ID | Latest |
 |---------|----------|--------|
-| Spring Core | `org.springframework:spring-core` | 7.1.0 |
-| Spring WebFlux | `org.springframework:spring-webflux` | 7.1.0 |
+| Spring Core | `org.springframework:spring-core` | 7.1.1 |
+| Spring WebFlux | `org.springframework:spring-webflux` | 7.1.1 |
 
 ### Kotlin
 
@@ -65,7 +65,7 @@ Latest stable versions from Maven Central.
 | Package | Maven ID | Latest |
 |---------|----------|--------|
 | SLF4J | `org.slf4j:slf4j-api` | 2.0.20 |
-| Logback | `ch.qos.logback:logback-classic` | 1.6.8 |
+| Logback | `ch.qos.logback:logback-classic` | 1.6.10 |
 | Log4j | `org.apache.logging.log4j:log4j-core` | 2.26.1 |
 
 ### Testing
@@ -101,7 +101,7 @@ Latest stable versions from Maven Central.
 
 | Package | Maven ID | Latest |
 |---------|----------|--------|
-| Project Reactor | `io.projectreactor:reactor-core` | 3.9.0 |
+| Project Reactor | `io.projectreactor:reactor-core` | 3.9.1 |
 
 ### Alternative Frameworks
 
@@ -132,7 +132,7 @@ Latest stable versions from Maven Central.
 
 | Package | Maven ID | Latest |
 |---------|----------|--------|
-| Micrometer | `io.micrometer:micrometer-core` | 1.18.0 |
+| Micrometer | `io.micrometer:micrometer-core` | 1.18.1 |
 
 ### OpenAPI / Docs
 
