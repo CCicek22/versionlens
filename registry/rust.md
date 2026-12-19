@@ -1,7 +1,7 @@
 # Rust Crate Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-18T09:20:17.458Z
+> Last updated: 2026-12-19T09:19:04.044Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -41,7 +41,7 @@ Latest stable versions from crates.io.
 | env_logger | 0.11.13 |
 | rand | 0.10.5 |
 | ring | 0.17.14 |
-| rustls | 0.24.0-dev.3 |
+| rustls | 0.24.0-dev.4 |
 | argon2 | 0.6.0 |
 | futures | 0.3.34 |
 | rayon | 1.12.0 |

@@ -1,7 +1,7 @@
 # Runtime & Language Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-18T09:20:17.459Z
+> Last updated: 2026-12-19T09:19:04.044Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -11,7 +11,7 @@ Latest stable versions of programming language runtimes.
 |---------|---------------|
 | Node.js | 26.15.1 (LTS) / 27.0.0-alpha.0.4.0 (Current) |
 | Python | 3.15.3 |
-| Bun | 1.4.5 |
+| Bun | 1.5.0 |
 | Deno | 2.9.9 |
 | Java (OpenJDK) | 25 (LTS) / 27 (Latest) |
 | Go | 1.27.5 |

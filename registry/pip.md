@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-18T09:20:17.458Z
+> Last updated: 2026-12-19T09:19:04.043Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -15,7 +15,7 @@ Latest stable versions of popular Python packages.
 | uvicorn | 0.58.0 |
 | flask | 3.1.3 |
 | django | 6.1.4 |
-| starlette | 1.10.0 |
+| starlette | 1.11.1 |
 | gunicorn | 27.0.1 |
 | sanic | 25.12.1 |
 | litestar | 2.25.0 |
@@ -68,8 +68,8 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| openai | 3.73.0 |
-| anthropic | 2.22.0 |
+| openai | 3.74.1 |
+| anthropic | 2.23.0 |
 | google-generativeai | 0.8.6 |
 | langchain | 1.7.0 |
 | langchain-core | 1.9.5 |
@@ -85,7 +85,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| crewai | 1.15.52 |
+| crewai | 1.15.54 |
 | autogen | 0.14.1 |
 | llama-index | 0.14.26 |
 
@@ -93,7 +93,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| boto3 | 1.45.3 |
+| boto3 | 1.45.5 |
 | google-cloud-storage | 3.18.2 |
 | firebase-admin | 7.8.0 |
 | azure-storage-blob | 12.31.1 |
@@ -110,7 +110,7 @@ Latest stable versions of popular Python packages.
 | ruff | 0.17.8 |
 | pyright | 1.1.414 |
 | selenium | 4.55.0 |
-| playwright | 1.66.0 |
+| playwright | 1.66.1 |
 | locust | 2.48.0 |
 
 ### CLI & Utils
@@ -118,7 +118,7 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | click | 8.5.1 |
-| typer | 0.29.4 |
+| typer | 0.29.5 |
 | rich | 15.0.0 |
 | pyyaml | 6.0.5 |
 | python-dotenv | 1.2.4 |

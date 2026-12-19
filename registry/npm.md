@@ -1,7 +1,7 @@
 # npm Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-18T09:20:17.457Z
+> Last updated: 2026-12-19T09:19:04.043Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -45,7 +45,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| @tanstack/react-query | 5.108.8 |
+| @tanstack/react-query | 5.108.9 |
 | @tanstack/react-table | 9.3.1 |
 | zustand | 5.1.0 |
 | jotai | 3.1.0 |
@@ -73,7 +73,7 @@ Latest stable versions of popular npm packages.
 | tailwindcss | 4.3.5 |
 | styled-components | 6.7.0 |
 | @emotion/react | 11.14.0 |
-| sass | 2.1.0 |
+| sass | 2.2.0 |
 
 ### Animation
 
@@ -90,7 +90,7 @@ Latest stable versions of popular npm packages.
 | zod | 4.6.7 |
 | yup | 1.7.1 |
 | joi | 18.3.2 |
-| react-hook-form | 7.93.0 |
+| react-hook-form | 7.94.0 |
 | @hookform/resolvers | 7.0.22 |
 | valibot | 1.6.0 |
 
@@ -105,8 +105,8 @@ Latest stable versions of popular npm packages.
 | nest | 0.1.6 |
 | @nestjs/core | 12.7.3 |
 | trpc | 0.11.3 |
-| @trpc/server | 11.37.1 |
-| @trpc/client | 11.37.1 |
+| @trpc/server | 11.37.2 |
+| @trpc/client | 11.37.2 |
 | axios | 1.22.0 |
 | ky | 2.3.0 |
 | got | 16.3.2 |
@@ -115,7 +115,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| @apollo/client | 4.3.11 |
+| @apollo/client | 4.3.12 |
 | @apollo/server | 6.0.1 |
 | graphql | 17.1.0 |
 | urql | 5.0.5 |
@@ -125,7 +125,7 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | socket.io | 4.8.4 |
-| ws | 8.23.3 |
+| ws | 8.23.4 |
 
 ### Database & ORM
 
@@ -171,7 +171,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| @aws-sdk/client-s3 | 3.1193.0 |
+| @aws-sdk/client-s3 | 3.1194.0 |
 | @google-cloud/storage | 9.1.0 |
 | @azure/storage-blob | 12.34.0 |
 
@@ -179,11 +179,11 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| openai | 7.77.0 |
-| @anthropic-ai/sdk | 1.22.0 |
+| openai | 7.79.0 |
+| @anthropic-ai/sdk | 1.23.0 |
 | @google/generative-ai | 0.24.1 |
-| ai | 7.1.14 |
-| langchain | 1.6.12 |
+| ai | 7.1.15 |
+| langchain | 1.6.13 |
 | @langchain/core | 1.5.6 |
 
 ### Testing
@@ -208,11 +208,11 @@ Latest stable versions of popular npm packages.
 |---------|--------|
 | typescript | 7.1.2 |
 | vite | 8.4.4 |
-| webpack | 5.114.0 |
+| webpack | 5.114.1 |
 | esbuild | 0.28.2 |
 | tsup | 9.0.0 |
 | turbo | 2.11.17 |
-| rollup | 5.0.2 |
+| rollup | 5.0.4 |
 | eslint | 10.17.0 |
 | prettier | 3.10.3 |
 | biome | 0.3.3 |
@@ -231,8 +231,8 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| nodemailer | 10.6.7 |
-| resend | 6.48.0 |
+| nodemailer | 10.6.8 |
+| resend | 6.50.0 |
 | @sendgrid/mail | 8.1.6 |
 
 ### File & Image
@@ -254,7 +254,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| i18next | 27.2.14 |
+| i18next | 27.2.15 |
 | react-i18next | 18.0.3 |
 
 ### Markdown / Content
@@ -277,8 +277,8 @@ Latest stable versions of popular npm packages.
 | uuid | 14.0.3 |
 | nanoid | 6.0.2 |
 | semver | 7.8.6 |
-| glob | 15.0.8 |
-| minimatch | 11.0.18 |
+| glob | 15.0.9 |
+| minimatch | 11.0.19 |
 | dotenv | 18.0.10 |
 | commander | 15.1.0 |
 | inquirer | 16.0.1 |
@@ -299,9 +299,9 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| bun | 1.4.5 |
+| bun | 1.5.0 |
 | tsx | 4.23.16 |
 | ts-node | 10.9.2 |
-| pnpm | 12.29.0 |
+| pnpm | 12.30.1 |
 | yarn | 1.22.22 |
 
