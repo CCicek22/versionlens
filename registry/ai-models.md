@@ -1,7 +1,7 @@
 # AI Model IDs
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-19T09:19:04.044Z
+> Last updated: 2026-12-20T09:19:33.001Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -79,7 +79,7 @@ No API keys needed.
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| DeepSeek-V3.2 | `deepseek-ai/DeepSeek-V3.2` | ? params | 14.4M |
+| DeepSeek-V3.2 | `deepseek-ai/DeepSeek-V3.2` | ? params | 14.3M |
 | DeepSeek-R1 | `deepseek-ai/DeepSeek-R1` | ? params | 2.2M |
 | DeepSeek-V3 | `deepseek-ai/DeepSeek-V3` | ? params | 1.1M |
 | DeepSeek-V4-Flash-0731 | `deepseek-ai/DeepSeek-V4-Flash-0731` | ? params | 0.9M |
@@ -90,13 +90,13 @@ No API keys needed.
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| Qwen3-4B-Instruct-2507 | `Qwen/Qwen3-4B-Instruct-2507` | ? params | 16.6M |
+| Qwen3-4B-Instruct-2507 | `Qwen/Qwen3-4B-Instruct-2507` | ? params | 13.1M |
 | Qwen3-14B | `Qwen/Qwen3-14B` | ? params | 12.1M |
-| Qwen3-0.6B | `Qwen/Qwen3-0.6B` | ? params | 11.2M |
-| Qwen3-8B | `Qwen/Qwen3-8B` | ? params | 5.2M |
-| Qwen3-Embedding-0.6B | `Qwen/Qwen3-Embedding-0.6B` | ? params | 4.8M |
-| Qwen2.5-7B-Instruct | `Qwen/Qwen2.5-7B-Instruct` | ? params | 4.7M |
-| Qwen3-32B | `Qwen/Qwen3-32B` | ? params | 4.0M |
+| Qwen3-0.6B | `Qwen/Qwen3-0.6B` | ? params | 10.9M |
+| Qwen3-8B | `Qwen/Qwen3-8B` | ? params | 5.0M |
+| Qwen2.5-7B-Instruct | `Qwen/Qwen2.5-7B-Instruct` | ? params | 4.8M |
+| Qwen3-Embedding-0.6B | `Qwen/Qwen3-Embedding-0.6B` | ? params | 4.7M |
+| Qwen3-32B | `Qwen/Qwen3-32B` | ? params | 3.9M |
 | Qwen2.5-0.5B-Instruct | `Qwen/Qwen2.5-0.5B-Instruct` | ? params | 3.6M |
 
 ### Mistral
@@ -127,7 +127,7 @@ No API keys needed.
 | Phi-4-mini-instruct | `microsoft/Phi-4-mini-instruct` | ? params | 0.3M |
 | Phi-3-mini-4k-instruct | `microsoft/Phi-3-mini-4k-instruct` | ? params | 0.3M |
 | phi-4 | `microsoft/phi-4` | ? params | 0.3M |
-| Phi-3.5-vision-instruct | `microsoft/Phi-3.5-vision-instruct` | ? params | 0.3M |
+| Phi-3.5-vision-instruct | `microsoft/Phi-3.5-vision-instruct` | ? params | 0.2M |
 | DialoGPT-medium | `microsoft/DialoGPT-medium` | ? params | 0.1M |
 | phi-2 | `microsoft/phi-2` | ? params | 0.1M |
 
@@ -135,7 +135,7 @@ No API keys needed.
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| Qwen3.6-35B-A3B-NVFP4 | `nvidia/Qwen3.6-35B-A3B-NVFP4` | ? params | 2.3M |
+| Qwen3.6-35B-A3B-NVFP4 | `nvidia/Qwen3.6-35B-A3B-NVFP4` | ? params | 2.4M |
 | Gemma-4-26B-A4B-NVFP4 | `nvidia/Gemma-4-26B-A4B-NVFP4` | ? params | 1.4M |
 | NVIDIA-Nemotron-3-Super-120B-A12B-BF16 | `nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16` | ? params | 0.7M |
 | NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4 | `nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4` | ? params | 0.7M |
@@ -144,10 +144,10 @@ No API keys needed.
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| gpt-oss-20b | `openai/gpt-oss-20b` | ? params | 5.4M |
-| gpt-oss-120b | `openai/gpt-oss-120b` | ? params | 1.7M |
+| gpt-oss-20b | `openai/gpt-oss-20b` | ? params | 5.2M |
+| gpt-oss-120b | `openai/gpt-oss-120b` | ? params | 1.6M |
 | gpt-oss-safeguard-20b | `openai/gpt-oss-safeguard-20b` | ? params | 0.1M |
 | gpt-oss-safeguard-120b | `openai/gpt-oss-safeguard-120b` | ? params | 0.0M |
 
 ---
-*Last updated: 2026-12-19 | Open models auto-fetched from HuggingFace*
+*Last updated: 2026-12-20 | Open models auto-fetched from HuggingFace*

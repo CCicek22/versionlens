@@ -1,7 +1,7 @@
 # npm Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-19T09:19:04.043Z
+> Last updated: 2026-12-20T09:19:32.999Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -16,7 +16,7 @@ Latest stable versions of popular npm packages.
 | next | 16.5.3 |
 | vue | 3.5.48 |
 | nuxt | 4.7.1 |
-| svelte | 5.61.1 |
+| svelte | 5.62.0 |
 | @sveltejs/kit | 3.5.3 |
 | angular | 1.8.3 |
 | @angular/core | 22.3.4 |
@@ -91,7 +91,7 @@ Latest stable versions of popular npm packages.
 | yup | 1.7.1 |
 | joi | 18.3.2 |
 | react-hook-form | 7.94.0 |
-| @hookform/resolvers | 7.0.22 |
+| @hookform/resolvers | 7.0.24 |
 | valibot | 1.6.0 |
 
 ### API & Server
@@ -179,7 +179,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| openai | 7.79.0 |
+| openai | 7.80.0 |
 | @anthropic-ai/sdk | 1.23.0 |
 | @google/generative-ai | 0.24.1 |
 | ai | 7.1.15 |
@@ -212,7 +212,7 @@ Latest stable versions of popular npm packages.
 | esbuild | 0.28.2 |
 | tsup | 9.0.0 |
 | turbo | 2.11.17 |
-| rollup | 5.0.4 |
+| rollup | 5.1.0 |
 | eslint | 10.17.0 |
 | prettier | 3.10.3 |
 | biome | 0.3.3 |
@@ -247,7 +247,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| bullmq | 6.7.16 |
+| bullmq | 6.9.0 |
 | bee-queue | 2.0.0 |
 
 ### i18n
@@ -255,7 +255,7 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | i18next | 27.2.15 |
-| react-i18next | 18.0.3 |
+| react-i18next | 18.0.4 |
 
 ### Markdown / Content
 
