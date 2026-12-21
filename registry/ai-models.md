@@ -1,7 +1,7 @@
 # AI Model IDs
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-20T09:19:33.001Z
+> Last updated: 2026-12-21T09:23:27.170Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -70,30 +70,30 @@ No API keys needed.
 | Llama-3.2-1B-Instruct | `meta-llama/Llama-3.2-1B-Instruct` | ? params | 1.5M |
 | Llama-3.2-3B-Instruct | `meta-llama/Llama-3.2-3B-Instruct` | ? params | 0.6M |
 | Meta-Llama-3-8B-Instruct | `meta-llama/Meta-Llama-3-8B-Instruct` | ? params | 0.5M |
-| Llama-3.2-1B | `meta-llama/Llama-3.2-1B` | ? params | 0.5M |
 | Llama-3.1-405B-FP8 | `meta-llama/Llama-3.1-405B-FP8` | ? params | 0.5M |
-| Llama-3.1-70B-Instruct | `meta-llama/Llama-3.1-70B-Instruct` | ? params | 0.4M |
+| Llama-3.2-1B | `meta-llama/Llama-3.2-1B` | ? params | 0.5M |
+| Llama-3.1-70B-Instruct | `meta-llama/Llama-3.1-70B-Instruct` | ? params | 0.5M |
 | Llama-3.1-8B | `meta-llama/Llama-3.1-8B` | ? params | 0.4M |
 
 ### DeepSeek
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| DeepSeek-V3.2 | `deepseek-ai/DeepSeek-V3.2` | ? params | 14.3M |
-| DeepSeek-R1 | `deepseek-ai/DeepSeek-R1` | ? params | 2.2M |
+| DeepSeek-V3.2 | `deepseek-ai/DeepSeek-V3.2` | ? params | 14.0M |
+| DeepSeek-R1 | `deepseek-ai/DeepSeek-R1` | ? params | 2.3M |
 | DeepSeek-V3 | `deepseek-ai/DeepSeek-V3` | ? params | 1.1M |
-| DeepSeek-V4-Flash-0731 | `deepseek-ai/DeepSeek-V4-Flash-0731` | ? params | 0.9M |
+| DeepSeek-V4-Flash-0731 | `deepseek-ai/DeepSeek-V4-Flash-0731` | ? params | 0.8M |
 | DeepSeek-R1-Distill-Qwen-32B | `deepseek-ai/DeepSeek-R1-Distill-Qwen-32B` | ? params | 0.8M |
-| DeepSeek-V4-Flash | `deepseek-ai/DeepSeek-V4-Flash` | ? params | 0.6M |
+| DeepSeek-V4-Flash | `deepseek-ai/DeepSeek-V4-Flash` | ? params | 0.5M |
 
 ### Qwen (Alibaba)
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| Qwen3-4B-Instruct-2507 | `Qwen/Qwen3-4B-Instruct-2507` | ? params | 13.1M |
-| Qwen3-14B | `Qwen/Qwen3-14B` | ? params | 12.1M |
-| Qwen3-0.6B | `Qwen/Qwen3-0.6B` | ? params | 10.9M |
-| Qwen3-8B | `Qwen/Qwen3-8B` | ? params | 5.0M |
+| Qwen3-4B-Instruct-2507 | `Qwen/Qwen3-4B-Instruct-2507` | ? params | 12.5M |
+| Qwen3-14B | `Qwen/Qwen3-14B` | ? params | 12.0M |
+| Qwen3-0.6B | `Qwen/Qwen3-0.6B` | ? params | 10.4M |
+| Qwen3-8B | `Qwen/Qwen3-8B` | ? params | 4.9M |
 | Qwen2.5-7B-Instruct | `Qwen/Qwen2.5-7B-Instruct` | ? params | 4.8M |
 | Qwen3-Embedding-0.6B | `Qwen/Qwen3-Embedding-0.6B` | ? params | 4.7M |
 | Qwen3-32B | `Qwen/Qwen3-32B` | ? params | 3.9M |
@@ -104,8 +104,8 @@ No API keys needed.
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
 | Mistral-7B-Instruct-v0.2 | `mistralai/Mistral-7B-Instruct-v0.2` | ? params | 0.8M |
-| Mistral-7B-v0.1 | `mistralai/Mistral-7B-v0.1` | ? params | 0.2M |
 | Mistral-7B-Instruct-v0.1 | `mistralai/Mistral-7B-Instruct-v0.1` | ? params | 0.2M |
+| Mistral-7B-v0.1 | `mistralai/Mistral-7B-v0.1` | ? params | 0.2M |
 | Devstral-Small-2507_gguf | `mistralai/Devstral-Small-2507_gguf` | ? params | 0.0M |
 | Magistral-Small-2507-GGUF | `mistralai/Magistral-Small-2507-GGUF` | ? params | 0.0M |
 
@@ -114,8 +114,8 @@ No API keys needed.
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
 | gemma-2-9b-it | `google/gemma-2-9b-it` | ? params | 0.5M |
-| gemma-2-2b-it | `google/gemma-2-2b-it` | ? params | 0.2M |
 | gemma-4-26B-A4B-it-assistant | `google/gemma-4-26B-A4B-it-assistant` | ? params | 0.2M |
+| gemma-2-2b-it | `google/gemma-2-2b-it` | ? params | 0.2M |
 | gemma-3-1b-it | `google/gemma-3-1b-it` | ? params | 0.2M |
 | gemma-2b | `google/gemma-2b` | ? params | 0.1M |
 | gemma-2-2b | `google/gemma-2-2b` | ? params | 0.1M |
@@ -144,10 +144,10 @@ No API keys needed.
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| gpt-oss-20b | `openai/gpt-oss-20b` | ? params | 5.2M |
+| gpt-oss-20b | `openai/gpt-oss-20b` | ? params | 5.1M |
 | gpt-oss-120b | `openai/gpt-oss-120b` | ? params | 1.6M |
 | gpt-oss-safeguard-20b | `openai/gpt-oss-safeguard-20b` | ? params | 0.1M |
 | gpt-oss-safeguard-120b | `openai/gpt-oss-safeguard-120b` | ? params | 0.0M |
 
 ---
-*Last updated: 2026-12-20 | Open models auto-fetched from HuggingFace*
+*Last updated: 2026-12-21 | Open models auto-fetched from HuggingFace*

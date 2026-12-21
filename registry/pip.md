@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-20T09:19:33.000Z
+> Last updated: 2026-12-21T09:23:27.169Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -71,8 +71,8 @@ Latest stable versions of popular Python packages.
 | openai | 3.74.1 |
 | anthropic | 2.23.0 |
 | google-generativeai | 0.8.6 |
-| langchain | 1.7.0 |
-| langchain-core | 1.9.5 |
+| langchain | 1.7.1 |
+| langchain-core | 1.9.6 |
 | transformers | 5.27.1 |
 | torch | 2.16.0 |
 | tensorflow | 2.22.0 |
@@ -196,7 +196,7 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | graphene | 3.4.3 |
-| strawberry-graphql | 0.347.0 |
+| strawberry-graphql | 0.347.3 |
 
 ### Config / Env
 

@@ -1,7 +1,7 @@
 # Runtime & Language Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-20T09:19:33.001Z
+> Last updated: 2026-12-21T09:23:27.169Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
