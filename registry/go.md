@@ -1,7 +1,7 @@
 # Go Module Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-21T09:23:27.169Z
+> Last updated: 2026-12-22T09:21:00.019Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 

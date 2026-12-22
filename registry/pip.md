@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-21T09:23:27.169Z
+> Last updated: 2026-12-22T09:21:00.018Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -11,7 +11,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| fastapi | 0.168.3 |
+| fastapi | 0.168.4 |
 | uvicorn | 0.58.0 |
 | flask | 3.1.3 |
 | django | 6.1.4 |
@@ -69,13 +69,13 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | openai | 3.74.1 |
-| anthropic | 2.23.0 |
+| anthropic | 2.24.0 |
 | google-generativeai | 0.8.6 |
 | langchain | 1.7.1 |
 | langchain-core | 1.9.6 |
 | transformers | 5.27.1 |
 | torch | 2.16.0 |
-| tensorflow | 2.22.0 |
+| tensorflow | 2.22.1 |
 | scikit-learn | 1.10.0 |
 | huggingface-hub | 2.8.0 |
 | diffusers | 0.43.0 |
@@ -93,7 +93,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| boto3 | 1.45.5 |
+| boto3 | 1.45.6 |
 | google-cloud-storage | 3.18.2 |
 | firebase-admin | 7.8.0 |
 | azure-storage-blob | 12.31.1 |
@@ -155,7 +155,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| qdrant-client | 1.20.1 |
+| qdrant-client | 1.21.0 |
 | pinecone-client | 6.0.0 |
 | chromadb | 1.5.9 |
 | weaviate-client | 4.25.1 |
@@ -196,7 +196,7 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | graphene | 3.4.3 |
-| strawberry-graphql | 0.347.3 |
+| strawberry-graphql | 0.348.0 |
 
 ### Config / Env
 
