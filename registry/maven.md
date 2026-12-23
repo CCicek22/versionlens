@@ -1,7 +1,7 @@
 # Java / Kotlin (Maven) Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-22T09:21:00.018Z
+> Last updated: 2026-12-23T09:20:26.233Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 

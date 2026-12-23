@@ -1,7 +1,7 @@
 # Docker Image Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-22T09:21:00.019Z
+> Last updated: 2026-12-23T09:20:26.233Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -32,7 +32,7 @@ Shows 3 variants: slim (smallest), alpine (minimal), debian (full).
 | ubuntu | 26.10 | - | - | - |
 | debian | 13.8 | 13.8-slim | - | - |
 | alpine | 3.25.1 | - | - | - |
-| grafana/grafana | 13.4.0 | 13.4.0-slim | - | - |
+| grafana/grafana | 13.4.1 | 13.4.1-slim | - | - |
 | prom/prometheus | 3.17.0 | - | - | - |
 | influxdb | latest | - | - | - |
 | keycloak/keycloak | latest | - | - | - |
