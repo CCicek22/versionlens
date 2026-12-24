@@ -1,7 +1,7 @@
 # npm Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-23T09:20:26.232Z
+> Last updated: 2026-12-24T09:19:54.741Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -91,7 +91,7 @@ Latest stable versions of popular npm packages.
 | yup | 1.7.1 |
 | joi | 18.3.2 |
 | react-hook-form | 7.94.0 |
-| @hookform/resolvers | 7.0.26 |
+| @hookform/resolvers | 7.0.27 |
 | valibot | 1.6.0 |
 
 ### API & Server
@@ -171,7 +171,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| @aws-sdk/client-s3 | 3.1196.0 |
+| @aws-sdk/client-s3 | 3.1197.0 |
 | @google-cloud/storage | 9.1.0 |
 | @azure/storage-blob | 12.34.0 |
 
@@ -182,7 +182,7 @@ Latest stable versions of popular npm packages.
 | openai | 7.82.1 |
 | @anthropic-ai/sdk | 1.25.0 |
 | @google/generative-ai | 0.24.1 |
-| ai | 7.1.18 |
+| ai | 7.1.20 |
 | langchain | 1.6.14 |
 | @langchain/core | 1.5.7 |
 
@@ -207,8 +207,8 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | typescript | 7.1.2 |
-| vite | 8.4.5 |
-| webpack | 5.114.2 |
+| vite | 8.4.6 |
+| webpack | 5.114.3 |
 | esbuild | 0.28.2 |
 | tsup | 9.0.0 |
 | turbo | 2.11.17 |
@@ -232,7 +232,7 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | nodemailer | 11.1.0 |
-| resend | 6.51.0 |
+| resend | 6.51.2 |
 | @sendgrid/mail | 8.1.6 |
 
 ### File & Image
@@ -247,7 +247,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| bullmq | 6.9.0 |
+| bullmq | 6.9.1 |
 | bee-queue | 2.0.0 |
 
 ### i18n
@@ -292,7 +292,7 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | lerna | 10.1.3 |
-| nx | 24.1.1 |
+| nx | 24.2.1 |
 | @changesets/cli | 3.2.0 |
 
 ### Runtime & Package Managers
