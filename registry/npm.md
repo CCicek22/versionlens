@@ -1,7 +1,7 @@
 # npm Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-24T09:19:54.741Z
+> Last updated: 2026-12-25T09:20:23.823Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -46,7 +46,7 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | @tanstack/react-query | 5.108.9 |
-| @tanstack/react-table | 9.3.7 |
+| @tanstack/react-table | 9.3.8 |
 | zustand | 5.1.1 |
 | jotai | 3.1.1 |
 | redux | 5.0.1 |
@@ -61,10 +61,10 @@ Latest stable versions of popular npm packages.
 |---------|--------|
 | @mui/material | 9.6.0 |
 | @chakra-ui/react | 3.38.0 |
-| @mantine/core | 9.9.1 |
+| @mantine/core | 9.9.2 |
 | @radix-ui/react-dialog | 1.3.6 |
 | @headlessui/react | 2.2.10 |
-| antd | 6.7.4 |
+| antd | 6.7.5 |
 
 ### Styling
 
@@ -91,7 +91,7 @@ Latest stable versions of popular npm packages.
 | yup | 1.7.1 |
 | joi | 18.3.2 |
 | react-hook-form | 7.94.0 |
-| @hookform/resolvers | 7.0.27 |
+| @hookform/resolvers | 7.0.29 |
 | valibot | 1.6.0 |
 
 ### API & Server
@@ -208,7 +208,7 @@ Latest stable versions of popular npm packages.
 |---------|--------|
 | typescript | 7.1.2 |
 | vite | 8.4.6 |
-| webpack | 5.114.3 |
+| webpack | 5.114.4 |
 | esbuild | 0.28.2 |
 | tsup | 9.0.0 |
 | turbo | 2.11.17 |
@@ -254,8 +254,8 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| i18next | 27.2.16 |
-| react-i18next | 18.0.4 |
+| i18next | 27.2.17 |
+| react-i18next | 18.0.5 |
 
 ### Markdown / Content
 
@@ -277,8 +277,8 @@ Latest stable versions of popular npm packages.
 | uuid | 14.0.3 |
 | nanoid | 6.0.2 |
 | semver | 7.8.6 |
-| glob | 15.0.10 |
-| minimatch | 11.0.22 |
+| glob | 15.0.12 |
+| minimatch | 11.0.23 |
 | dotenv | 18.0.10 |
 | commander | 15.1.0 |
 | inquirer | 16.0.2 |

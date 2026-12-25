@@ -1,7 +1,7 @@
 # Go Module Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-24T09:19:54.742Z
+> Last updated: 2026-12-25T09:20:23.824Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -15,7 +15,7 @@ Latest stable versions from proxy.golang.org.
 | Gorilla Mux | `github.com/gorilla/mux` | 1.8.1 |
 | GORM | `gorm.io/gorm` | 1.31.2 |
 | sqlx | `github.com/jmoiron/sqlx` | 1.4.0 |
-| pgx (Postgres) | `github.com/jackc/pgx/v5` | 5.13.0 |
+| pgx (Postgres) | `github.com/jackc/pgx/v5` | 5.14.0 |
 | MongoDB Driver | `go.mongodb.org/mongo-driver` | 1.17.10 |
 | go-redis | `github.com/redis/go-redis/v9` | 9.24.1 |
 | gRPC-Go | `google.golang.org/grpc` | 1.86.0 |

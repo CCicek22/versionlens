@@ -1,7 +1,7 @@
 # Runtime & Language Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-24T09:19:54.742Z
+> Last updated: 2026-12-25T09:20:23.824Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -15,7 +15,7 @@ Latest stable versions of programming language runtimes.
 | Deno | 2.9.10 |
 | Java (OpenJDK) | 25 (LTS) / 27 (Latest) |
 | Go | 1.27.5 |
-| Rust | 1.100.1 |
+| Rust | 1.101.0 |
 | Ruby | 4.0.10 |
 | PHP | 8.6.1 |
 | .NET | 11.0.1 |
