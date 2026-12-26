@@ -1,7 +1,7 @@
 # Go Module Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-25T09:20:23.824Z
+> Last updated: 2026-12-26T09:19:09.822Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -9,7 +9,7 @@ Latest stable versions from proxy.golang.org.
 
 | Module | Import Path | Latest |
 |--------|-------------|--------|
-| Gin | `github.com/gin-gonic/gin` | 1.12.0 |
+| Gin | `github.com/gin-gonic/gin` | 1.13.0 |
 | Fiber | `github.com/gofiber/fiber/v2` | 2.52.16 |
 | Echo | `github.com/labstack/echo/v4` | 4.16.6 |
 | Gorilla Mux | `github.com/gorilla/mux` | 1.8.1 |

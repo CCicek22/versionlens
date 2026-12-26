@@ -1,7 +1,7 @@
 # Java / Kotlin (Maven) Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-25T09:20:23.824Z
+> Last updated: 2026-12-26T09:19:09.822Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -81,7 +81,7 @@ Latest stable versions from Maven Central.
 | Package | Maven ID | Latest |
 |---------|----------|--------|
 | Lombok | `org.projectlombok:lombok` | 1.18.48 |
-| MapStruct | `org.mapstruct:mapstruct` | 1.6.3 |
+| MapStruct | `org.mapstruct:mapstruct` | 1.7.0 |
 | Guava | `com.google.guava:guava` | 33.8.0-jre |
 | Commons Lang3 | `org.apache.commons:commons-lang3` | 3.22.0 |
 

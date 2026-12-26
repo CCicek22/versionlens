@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-25T09:20:23.823Z
+> Last updated: 2026-12-26T09:19:09.822Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -11,7 +11,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| fastapi | 0.168.4 |
+| fastapi | 0.168.5 |
 | uvicorn | 0.58.0 |
 | flask | 3.1.3 |
 | django | 6.1.4 |
@@ -121,7 +121,7 @@ Latest stable versions of popular Python packages.
 | typer | 0.29.5 |
 | rich | 15.0.0 |
 | pyyaml | 6.0.5 |
-| python-dotenv | 1.2.4 |
+| python-dotenv | 1.2.5 |
 | argparse | 1.4.0 |
 | tqdm | 4.70.2 |
 
