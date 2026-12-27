@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-26T09:19:09.822Z
+> Last updated: 2026-12-27T09:19:04.158Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -72,7 +72,7 @@ Latest stable versions of popular Python packages.
 | anthropic | 2.25.0 |
 | google-generativeai | 0.8.6 |
 | langchain | 1.7.1 |
-| langchain-core | 1.9.6 |
+| langchain-core | 1.9.7 |
 | transformers | 5.27.1 |
 | torch | 2.16.0 |
 | tensorflow | 2.22.1 |
@@ -85,7 +85,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| crewai | 1.15.54 |
+| crewai | 1.15.55 |
 | autogen | 0.14.1 |
 | llama-index | 0.14.26 |
 
@@ -105,7 +105,7 @@ Latest stable versions of popular Python packages.
 | pytest | 9.2.0 |
 | pytest-asyncio | 1.5.0 |
 | pytest-cov | 7.1.0 |
-| coverage | 7.18.0 |
+| coverage | 7.18.1 |
 | mypy | 2.5.0 |
 | ruff | 0.17.8 |
 | pyright | 1.1.414 |
@@ -118,7 +118,7 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | click | 8.5.1 |
-| typer | 0.29.5 |
+| typer | 0.30.1 |
 | rich | 15.0.0 |
 | pyyaml | 6.0.5 |
 | python-dotenv | 1.2.5 |

@@ -1,7 +1,7 @@
 # npm Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-26T09:19:09.821Z
+> Last updated: 2026-12-27T09:19:04.157Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -45,13 +45,13 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| @tanstack/react-query | 5.108.10 |
+| @tanstack/react-query | 5.108.11 |
 | @tanstack/react-table | 9.3.8 |
 | zustand | 5.1.1 |
 | jotai | 3.1.1 |
 | redux | 5.0.1 |
 | @reduxjs/toolkit | 2.17.0 |
-| mobx | 7.1.8 |
+| mobx | 7.1.9 |
 | recoil | 0.7.7 |
 | swr | 2.5.1 |
 
@@ -62,7 +62,7 @@ Latest stable versions of popular npm packages.
 | @mui/material | 9.6.0 |
 | @chakra-ui/react | 3.38.0 |
 | @mantine/core | 9.9.2 |
-| @radix-ui/react-dialog | 1.3.7 |
+| @radix-ui/react-dialog | 1.3.8 |
 | @headlessui/react | 2.2.10 |
 | antd | 6.7.5 |
 
@@ -182,7 +182,7 @@ Latest stable versions of popular npm packages.
 | openai | 7.82.1 |
 | @anthropic-ai/sdk | 1.25.0 |
 | @google/generative-ai | 0.24.1 |
-| ai | 7.1.20 |
+| ai | 7.1.21 |
 | langchain | 1.6.14 |
 | @langchain/core | 1.5.7 |
 
@@ -231,7 +231,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| nodemailer | 11.3.0 |
+| nodemailer | 11.4.1 |
 | resend | 6.51.2 |
 | @sendgrid/mail | 8.1.6 |
 
@@ -241,13 +241,13 @@ Latest stable versions of popular npm packages.
 |---------|--------|
 | multer | 2.5.0 |
 | sharp | 0.35.6 |
-| jimp | 2.3.1 |
+| jimp | 2.4.0 |
 
 ### Queue & Jobs
 
 | Package | Latest |
 |---------|--------|
-| bullmq | 6.9.2 |
+| bullmq | 6.9.3 |
 | bee-queue | 2.0.0 |
 
 ### i18n
@@ -277,8 +277,8 @@ Latest stable versions of popular npm packages.
 | uuid | 14.0.3 |
 | nanoid | 6.0.2 |
 | semver | 7.8.6 |
-| glob | 15.0.15 |
-| minimatch | 11.0.27 |
+| glob | 15.0.16 |
+| minimatch | 11.0.28 |
 | dotenv | 18.0.10 |
 | commander | 15.1.0 |
 | inquirer | 16.0.3 |
