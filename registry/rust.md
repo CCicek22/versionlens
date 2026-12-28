@@ -1,7 +1,7 @@
 # Rust Crate Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-27T09:19:04.159Z
+> Last updated: 2026-12-28T09:23:22.606Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -9,7 +9,7 @@ Latest stable versions from crates.io.
 
 | Crate | Latest |
 |-------|--------|
-| tokio | 1.55.0 |
+| tokio | 1.55.1 |
 | async-std | 1.13.2 |
 | smol | 2.0.2 |
 | actix-web | 4.25.0 |
@@ -33,7 +33,7 @@ Latest stable versions from crates.io.
 | clap | 4.6.10 |
 | structopt | 0.3.26 |
 | anyhow | 1.0.105 |
-| thiserror | 2.0.24 |
+| thiserror | 2.0.27 |
 | color-eyre | 0.6.5 |
 | tracing | 0.1.45 |
 | tracing-subscriber | 0.3.24 |

@@ -1,7 +1,7 @@
 # npm Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-27T09:19:04.157Z
+> Last updated: 2026-12-28T09:23:22.605Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -45,7 +45,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| @tanstack/react-query | 5.108.11 |
+| @tanstack/react-query | 5.109.0 |
 | @tanstack/react-table | 9.3.8 |
 | zustand | 5.1.1 |
 | jotai | 3.1.1 |
@@ -91,7 +91,7 @@ Latest stable versions of popular npm packages.
 | yup | 1.7.1 |
 | joi | 18.3.2 |
 | react-hook-form | 7.94.0 |
-| @hookform/resolvers | 7.0.29 |
+| @hookform/resolvers | 7.0.37 |
 | valibot | 1.6.0 |
 
 ### API & Server
@@ -136,7 +136,7 @@ Latest stable versions of popular npm packages.
 | @prisma/client | 7.10.1 |
 | typeorm | 1.1.4 |
 | knex | 3.3.0 |
-| mongoose | 9.13.6 |
+| mongoose | 9.13.7 |
 | sequelize | 6.37.8 |
 | ioredis | 6.2.0 |
 | pg | 8.23.1 |
@@ -200,7 +200,7 @@ Latest stable versions of popular npm packages.
 | supertest | 7.3.2 |
 | puppeteer | 26.3.0 |
 | selenium-webdriver | 4.55.0 |
-| @storybook/react | 11.1.0 |
+| @storybook/react | 11.1.1 |
 
 ### Build & Dev Tools
 
@@ -277,7 +277,7 @@ Latest stable versions of popular npm packages.
 | uuid | 14.0.3 |
 | nanoid | 6.0.2 |
 | semver | 7.8.6 |
-| glob | 15.0.16 |
+| glob | 15.0.17 |
 | minimatch | 11.0.28 |
 | dotenv | 18.0.10 |
 | commander | 15.1.0 |
