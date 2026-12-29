@@ -1,7 +1,7 @@
 # AI Model IDs
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-28T09:23:22.606Z
+> Last updated: 2026-12-29T09:20:57.648Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -79,7 +79,7 @@ No API keys needed.
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| DeepSeek-V3.2 | `deepseek-ai/DeepSeek-V3.2` | ? params | 13.2M |
+| DeepSeek-V3.2 | `deepseek-ai/DeepSeek-V3.2` | ? params | 13.1M |
 | DeepSeek-R1 | `deepseek-ai/DeepSeek-R1` | ? params | 2.4M |
 | DeepSeek-V3 | `deepseek-ai/DeepSeek-V3` | ? params | 1.0M |
 | DeepSeek-V4.1-Flash | `deepseek-ai/DeepSeek-V4.1-Flash` | ? params | 0.8M |
@@ -90,9 +90,9 @@ No API keys needed.
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| Qwen3-14B | `Qwen/Qwen3-14B` | ? params | 10.8M |
-| Qwen3-0.6B | `Qwen/Qwen3-0.6B` | ? params | 9.4M |
-| Qwen3-4B-Instruct-2507 | `Qwen/Qwen3-4B-Instruct-2507` | ? params | 7.5M |
+| Qwen3-14B | `Qwen/Qwen3-14B` | ? params | 10.6M |
+| Qwen3-0.6B | `Qwen/Qwen3-0.6B` | ? params | 9.2M |
+| Qwen3-4B-Instruct-2507 | `Qwen/Qwen3-4B-Instruct-2507` | ? params | 7.0M |
 | Qwen2.5-7B-Instruct | `Qwen/Qwen2.5-7B-Instruct` | ? params | 4.9M |
 | Qwen3-8B | `Qwen/Qwen3-8B` | ? params | 4.5M |
 | Qwen3-Embedding-0.6B | `Qwen/Qwen3-Embedding-0.6B` | ? params | 4.3M |
@@ -126,7 +126,7 @@ No API keys needed.
 |-------|----------------|------|-----------|
 | Phi-4-mini-instruct | `microsoft/Phi-4-mini-instruct` | ? params | 0.3M |
 | phi-4 | `microsoft/phi-4` | ? params | 0.3M |
-| Phi-3-mini-4k-instruct | `microsoft/Phi-3-mini-4k-instruct` | ? params | 0.3M |
+| Phi-3-mini-4k-instruct | `microsoft/Phi-3-mini-4k-instruct` | ? params | 0.2M |
 | Phi-3.5-vision-instruct | `microsoft/Phi-3.5-vision-instruct` | ? params | 0.2M |
 | DialoGPT-medium | `microsoft/DialoGPT-medium` | ? params | 0.2M |
 | Phi-3.5-mini-instruct | `microsoft/Phi-3.5-mini-instruct` | ? params | 0.1M |
@@ -145,9 +145,9 @@ No API keys needed.
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
 | gpt-oss-20b | `openai/gpt-oss-20b` | ? params | 4.7M |
-| gpt-oss-120b | `openai/gpt-oss-120b` | ? params | 1.4M |
+| gpt-oss-120b | `openai/gpt-oss-120b` | ? params | 1.3M |
 | gpt-oss-safeguard-20b | `openai/gpt-oss-safeguard-20b` | ? params | 0.0M |
 | gpt-oss-safeguard-120b | `openai/gpt-oss-safeguard-120b` | ? params | 0.0M |
 
 ---
-*Last updated: 2026-12-28 | Open models auto-fetched from HuggingFace*
+*Last updated: 2026-12-29 | Open models auto-fetched from HuggingFace*

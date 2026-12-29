@@ -1,7 +1,7 @@
 # npm Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-28T09:23:22.605Z
+> Last updated: 2026-12-29T09:20:57.646Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -21,7 +21,7 @@ Latest stable versions of popular npm packages.
 | angular | 1.8.3 |
 | @angular/core | 22.3.4 |
 | solid-js | 2.0.6 |
-| astro | 7.5.3 |
+| astro | 7.5.4 |
 | remix | 3.5.0 |
 | gatsby | 5.16.2 |
 
@@ -91,7 +91,7 @@ Latest stable versions of popular npm packages.
 | yup | 1.7.1 |
 | joi | 18.3.2 |
 | react-hook-form | 7.94.0 |
-| @hookform/resolvers | 7.0.37 |
+| @hookform/resolvers | 7.0.39 |
 | valibot | 1.6.0 |
 
 ### API & Server
@@ -117,7 +117,7 @@ Latest stable versions of popular npm packages.
 |---------|--------|
 | @apollo/client | 4.3.12 |
 | @apollo/server | 6.0.1 |
-| graphql | 17.1.0 |
+| graphql | 17.2.0 |
 | urql | 5.0.5 |
 
 ### WebSocket / Realtime
@@ -171,7 +171,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| @aws-sdk/client-s3 | 3.1197.0 |
+| @aws-sdk/client-s3 | 3.1198.0 |
 | @google-cloud/storage | 9.1.0 |
 | @azure/storage-blob | 12.34.0 |
 
@@ -182,8 +182,8 @@ Latest stable versions of popular npm packages.
 | openai | 7.82.1 |
 | @anthropic-ai/sdk | 1.25.0 |
 | @google/generative-ai | 0.24.1 |
-| ai | 7.1.21 |
-| langchain | 1.6.14 |
+| ai | 7.1.22 |
+| langchain | 1.6.16 |
 | @langchain/core | 1.5.7 |
 
 ### Testing
@@ -200,7 +200,7 @@ Latest stable versions of popular npm packages.
 | supertest | 7.3.2 |
 | puppeteer | 26.3.0 |
 | selenium-webdriver | 4.55.0 |
-| @storybook/react | 11.1.1 |
+| @storybook/react | 11.1.2 |
 
 ### Build & Dev Tools
 
@@ -208,15 +208,15 @@ Latest stable versions of popular npm packages.
 |---------|--------|
 | typescript | 7.1.2 |
 | vite | 8.4.6 |
-| webpack | 5.114.4 |
+| webpack | 5.114.5 |
 | esbuild | 0.28.2 |
 | tsup | 9.0.0 |
-| turbo | 2.11.17 |
+| turbo | 2.11.18 |
 | rollup | 5.2.1 |
 | eslint | 10.17.0 |
 | prettier | 3.10.3 |
 | biome | 0.3.3 |
-| oxlint | 1.99.0 |
+| oxlint | 1.100.0 |
 
 ### Bundlers & Config
 
@@ -247,7 +247,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| bullmq | 6.9.3 |
+| bullmq | 6.9.6 |
 | bee-queue | 2.0.0 |
 
 ### i18n
@@ -261,7 +261,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| marked | 18.4.4 |
+| marked | 18.4.5 |
 | remark | 15.0.1 |
 | mdx | 0.3.1 |
 
@@ -277,8 +277,8 @@ Latest stable versions of popular npm packages.
 | uuid | 14.0.3 |
 | nanoid | 6.0.2 |
 | semver | 7.8.6 |
-| glob | 15.0.17 |
-| minimatch | 11.0.28 |
+| glob | 15.0.19 |
+| minimatch | 11.0.30 |
 | dotenv | 18.0.10 |
 | commander | 15.1.0 |
 | inquirer | 16.0.3 |

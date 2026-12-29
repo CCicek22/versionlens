@@ -1,7 +1,7 @@
 # Docker Image Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-28T09:23:22.606Z
+> Last updated: 2026-12-29T09:20:57.648Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -12,7 +12,7 @@ Shows 3 variants: slim (smallest), alpine (minimal), debian (full).
 |-------|---------|------|--------|--------|
 | node | 26.15.1 | 26.15.1-slim | 26.15.1-alpine | 26.15.1-trixie |
 | python | 3.15.3 | 3.15.3-slim | 3.15.3-alpine | 3.15.3-trixie |
-| ruby | latest | - | - | - |
+| ruby | 4.0.10 | 4.0.10-slim | 4.0.10-alpine | 4.0.10-trixie |
 | php | 8.6.1 | - | 8.6.1-alpine | 8.6.1-trixie |
 | golang | 1.27.5 | - | 1.27.5-alpine | 1.27.5-trixie |
 | openjdk | 27.0.1.1+4 | - | - | - |
@@ -25,7 +25,7 @@ Shows 3 variants: slim (smallest), alpine (minimal), debian (full).
 | nginx | 1.31.11 | - | 1.31.11-alpine | 1.31.11-trixie |
 | httpd | 2.4.72 | - | 2.4.72-alpine | 2.4.72-trixie |
 | traefik | 3.8.3 | - | - | - |
-| haproxy | 3.5.2 | - | - | - |
+| haproxy | 3.5.2 | - | 3.5.2-alpine | 3.5.2-trixie |
 | rabbitmq | 4.4.2 | - | 4.4.2-alpine | - |
 | memcached | 1.6.47 | - | 1.6.47-alpine | 1.6.47-trixie |
 | elasticsearch | 9.6.0 | - | - | - |

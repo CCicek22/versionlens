@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-28T09:23:22.605Z
+> Last updated: 2026-12-29T09:20:57.647Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -11,7 +11,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| fastapi | 0.169.1 |
+| fastapi | 0.170.1 |
 | uvicorn | 0.58.0 |
 | flask | 3.1.3 |
 | django | 6.1.4 |
@@ -44,7 +44,7 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | pandas | 3.1.2 |
-| numpy | 2.5.5 |
+| numpy | 2.6.0 |
 | polars | 2.2.0 |
 | scipy | 1.18.1 |
 
@@ -72,13 +72,13 @@ Latest stable versions of popular Python packages.
 | anthropic | 2.25.0 |
 | google-generativeai | 0.8.6 |
 | langchain | 1.7.1 |
-| langchain-core | 1.9.7 |
+| langchain-core | 1.9.8 |
 | transformers | 5.27.1 |
 | torch | 2.16.0 |
 | tensorflow | 2.22.1 |
 | scikit-learn | 1.10.0 |
 | huggingface-hub | 2.8.0 |
-| diffusers | 0.43.0 |
+| diffusers | 0.44.0 |
 | accelerate | 1.16.0 |
 
 ### AI Frameworks
@@ -93,7 +93,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| boto3 | 1.45.8 |
+| boto3 | 1.45.9 |
 | google-cloud-storage | 3.18.2 |
 | firebase-admin | 7.8.0 |
 | azure-storage-blob | 12.31.1 |
@@ -118,7 +118,7 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | click | 8.5.1 |
-| typer | 0.30.1 |
+| typer | 0.30.3 |
 | rich | 15.0.0 |
 | pyyaml | 6.0.5 |
 | python-dotenv | 1.2.5 |
