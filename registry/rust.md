@@ -1,7 +1,7 @@
 # Rust Crate Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-29T09:20:57.648Z
+> Last updated: 2026-12-30T09:20:20.150Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -12,13 +12,13 @@ Latest stable versions from crates.io.
 | tokio | 1.55.1 |
 | async-std | 1.13.2 |
 | smol | 2.0.2 |
-| actix-web | 4.25.1 |
+| actix-web | 4.25.2 |
 | axum | 0.8.9 |
 | rocket | 0.6.0-rc.1 |
 | warp | 0.4.4 |
 | poem | 3.1.12 |
 | hyper | 1.13.1 |
-| reqwest | 0.13.5 |
+| reqwest | 0.13.6 |
 | ureq | 3.6.1 |
 | serde | 1.0.230 |
 | serde_json | 1.0.157 |

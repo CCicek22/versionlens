@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-29T09:20:57.647Z
+> Last updated: 2026-12-30T09:20:20.149Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -11,7 +11,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| fastapi | 0.170.1 |
+| fastapi | 0.170.4 |
 | uvicorn | 0.58.0 |
 | flask | 3.1.3 |
 | django | 6.1.4 |
@@ -93,7 +93,7 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| boto3 | 1.45.9 |
+| boto3 | 1.45.10 |
 | google-cloud-storage | 3.18.2 |
 | firebase-admin | 7.8.0 |
 | azure-storage-blob | 12.31.1 |
@@ -111,14 +111,14 @@ Latest stable versions of popular Python packages.
 | pyright | 1.1.414 |
 | selenium | 4.55.0 |
 | playwright | 1.66.1 |
-| locust | 2.48.0 |
+| locust | 2.49.0 |
 
 ### CLI & Utils
 
 | Package | Latest |
 |---------|--------|
 | click | 8.5.1 |
-| typer | 0.30.3 |
+| typer | 0.31.1 |
 | rich | 15.0.0 |
 | pyyaml | 6.0.5 |
 | python-dotenv | 1.2.5 |
@@ -130,7 +130,7 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | pyjwt | 2.15.1 |
-| passlib | 1.9.6 |
+| passlib | 1.10.0 |
 | cryptography | 51.0.1 |
 | bcrypt | 5.1.0 |
 
@@ -196,7 +196,7 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | graphene | 3.4.3 |
-| strawberry-graphql | 0.350.0 |
+| strawberry-graphql | 0.350.1 |
 
 ### Config / Env
 
@@ -218,6 +218,6 @@ Latest stable versions of popular Python packages.
 
 | Package | Latest |
 |---------|--------|
-| anyio | 4.16.0 |
+| anyio | 4.17.0 |
 | uvloop | 0.24.0 |
 

@@ -1,7 +1,7 @@
 # CLI Tools & GitHub Releases
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-29T09:20:57.648Z
+> Last updated: 2026-12-30T09:20:20.150Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -22,7 +22,7 @@ Latest versions of popular developer tools.
 | Kubernetes | 1.38.0 | kubernetes/kubernetes |
 | Helm | 4.3.3 | helm/helm |
 | Docker Compose | 5.8.1 | docker/compose |
-| Pulumi | 3.283.0 | pulumi/pulumi |
+| Pulumi | 3.284.0 | pulumi/pulumi |
 | Argo CD | 3.6.7 | argoproj/argo-cd |
 | Tailwind CSS | 4.3.5 | tailwindlabs/tailwindcss |
 | Biome | 2.6.12 | biomejs/biome |
