@@ -1,7 +1,7 @@
 # Rust Crate Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-30T09:20:20.150Z
+> Last updated: 2026-12-31T09:20:17.703Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -21,7 +21,7 @@ Latest stable versions from crates.io.
 | reqwest | 0.13.6 |
 | ureq | 3.6.1 |
 | serde | 1.0.230 |
-| serde_json | 1.0.157 |
+| serde_json | 1.0.158 |
 | toml | 1.2.3+spec-1.1.0 |
 | csv | 1.4.0 |
 | sqlx | 0.9.1 |
@@ -33,7 +33,7 @@ Latest stable versions from crates.io.
 | clap | 4.6.10 |
 | structopt | 0.3.26 |
 | anyhow | 1.0.105 |
-| thiserror | 2.0.27 |
+| thiserror | 2.0.28 |
 | color-eyre | 0.6.5 |
 | tracing | 0.1.45 |
 | tracing-subscriber | 0.3.24 |
@@ -56,5 +56,5 @@ Latest stable versions from crates.io.
 | tera | 2.4.0 |
 | mockall | 0.15.0 |
 | wiremock | 0.6.5 |
-| uuid | 1.30.0 |
+| uuid | 1.30.1 |
 

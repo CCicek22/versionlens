@@ -1,7 +1,7 @@
 # AI Model IDs
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-30T09:20:20.150Z
+> Last updated: 2026-12-31T09:20:17.704Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -66,38 +66,38 @@ No API keys needed.
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| Llama-3.1-8B-Instruct | `meta-llama/Llama-3.1-8B-Instruct` | ? params | 3.3M |
+| Llama-3.1-8B-Instruct | `meta-llama/Llama-3.1-8B-Instruct` | ? params | 3.2M |
 | Llama-3.2-1B-Instruct | `meta-llama/Llama-3.2-1B-Instruct` | ? params | 1.4M |
 | Llama-3.1-405B-FP8 | `meta-llama/Llama-3.1-405B-FP8` | ? params | 0.5M |
 | Llama-3.1-70B-Instruct | `meta-llama/Llama-3.1-70B-Instruct` | ? params | 0.5M |
 | Llama-3.2-3B-Instruct | `meta-llama/Llama-3.2-3B-Instruct` | ? params | 0.4M |
 | Meta-Llama-3-8B-Instruct | `meta-llama/Meta-Llama-3-8B-Instruct` | ? params | 0.4M |
-| Llama-3.1-8B | `meta-llama/Llama-3.1-8B` | ? params | 0.4M |
+| Llama-3.1-8B | `meta-llama/Llama-3.1-8B` | ? params | 0.3M |
 | Llama-3.2-3B | `meta-llama/Llama-3.2-3B` | ? params | 0.3M |
 
 ### DeepSeek
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| DeepSeek-V3.2 | `deepseek-ai/DeepSeek-V3.2` | ? params | 12.9M |
-| DeepSeek-R1 | `deepseek-ai/DeepSeek-R1` | ? params | 2.4M |
+| DeepSeek-V3.2 | `deepseek-ai/DeepSeek-V3.2` | ? params | 12.7M |
+| DeepSeek-R1 | `deepseek-ai/DeepSeek-R1` | ? params | 2.2M |
 | DeepSeek-V3 | `deepseek-ai/DeepSeek-V3` | ? params | 1.0M |
 | DeepSeek-V4.1-Flash | `deepseek-ai/DeepSeek-V4.1-Flash` | ? params | 0.8M |
-| DeepSeek-R1-Distill-Qwen-32B | `deepseek-ai/DeepSeek-R1-Distill-Qwen-32B` | ? params | 0.7M |
-| DeepSeek-V4-Flash-0731 | `deepseek-ai/DeepSeek-V4-Flash-0731` | ? params | 0.5M |
+| DeepSeek-R1-Distill-Qwen-32B | `deepseek-ai/DeepSeek-R1-Distill-Qwen-32B` | ? params | 0.6M |
+| DeepSeek-R1-Distill-Qwen-1.5B | `deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B` | ? params | 0.5M |
 
 ### Qwen (Alibaba)
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| Qwen3-14B | `Qwen/Qwen3-14B` | ? params | 10.5M |
-| Qwen3-0.6B | `Qwen/Qwen3-0.6B` | ? params | 9.2M |
+| Qwen3-14B | `Qwen/Qwen3-14B` | ? params | 10.4M |
+| Qwen3-0.6B | `Qwen/Qwen3-0.6B` | ? params | 9.0M |
 | Qwen2.5-7B-Instruct | `Qwen/Qwen2.5-7B-Instruct` | ? params | 4.8M |
-| Qwen3-8B | `Qwen/Qwen3-8B` | ? params | 4.5M |
-| Qwen3-4B-Instruct-2507 | `Qwen/Qwen3-4B-Instruct-2507` | ? params | 4.3M |
+| Qwen3-8B | `Qwen/Qwen3-8B` | ? params | 4.4M |
 | Qwen3-Embedding-0.6B | `Qwen/Qwen3-Embedding-0.6B` | ? params | 4.2M |
 | Qwen3-32B | `Qwen/Qwen3-32B` | ? params | 3.6M |
 | Qwen2.5-0.5B-Instruct | `Qwen/Qwen2.5-0.5B-Instruct` | ? params | 3.5M |
+| Qwen3-4B-Instruct-2507 | `Qwen/Qwen3-4B-Instruct-2507` | ? params | 3.3M |
 
 ### Mistral
 
@@ -135,7 +135,7 @@ No API keys needed.
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| Qwen3.6-35B-A3B-NVFP4 | `nvidia/Qwen3.6-35B-A3B-NVFP4` | ? params | 2.5M |
+| Qwen3.6-35B-A3B-NVFP4 | `nvidia/Qwen3.6-35B-A3B-NVFP4` | ? params | 2.4M |
 | Gemma-4-26B-A4B-NVFP4 | `nvidia/Gemma-4-26B-A4B-NVFP4` | ? params | 1.1M |
 | NVIDIA-Nemotron-3-Super-120B-A12B-BF16 | `nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16` | ? params | 0.6M |
 | NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4 | `nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4` | ? params | 0.6M |
@@ -144,10 +144,10 @@ No API keys needed.
 
 | Model | HuggingFace ID | Size | Downloads |
 |-------|----------------|------|-----------|
-| gpt-oss-20b | `openai/gpt-oss-20b` | ? params | 4.7M |
+| gpt-oss-20b | `openai/gpt-oss-20b` | ? params | 4.6M |
 | gpt-oss-120b | `openai/gpt-oss-120b` | ? params | 1.3M |
 | gpt-oss-safeguard-20b | `openai/gpt-oss-safeguard-20b` | ? params | 0.0M |
 | gpt-oss-safeguard-120b | `openai/gpt-oss-safeguard-120b` | ? params | 0.0M |
 
 ---
-*Last updated: 2026-12-30 | Open models auto-fetched from HuggingFace*
+*Last updated: 2026-12-31 | Open models auto-fetched from HuggingFace*
