@@ -1,7 +1,7 @@
 # npm Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2026-12-31T09:20:17.702Z
+> Last updated: 2027-01-01T09:19:55.328Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -14,16 +14,16 @@ Latest stable versions of popular npm packages.
 | react | 19.3.1 |
 | react-dom | 19.3.1 |
 | next | 16.5.3 |
-| vue | 3.5.48 |
+| vue | 3.5.49 |
 | nuxt | 4.7.1 |
 | svelte | 5.64.0 |
-| @sveltejs/kit | 3.7.0 |
+| @sveltejs/kit | 3.7.1 |
 | angular | 1.8.3 |
 | @angular/core | 22.3.4 |
 | solid-js | 2.0.6 |
-| astro | 7.5.5 |
+| astro | 7.5.8 |
 | remix | 3.5.0 |
-| gatsby | 5.16.3 |
+| gatsby | 5.16.5 |
 
 ### React Native / Mobile
 
@@ -48,7 +48,7 @@ Latest stable versions of popular npm packages.
 | @tanstack/react-query | 5.109.0 |
 | @tanstack/react-table | 9.3.8 |
 | zustand | 5.1.1 |
-| jotai | 3.1.1 |
+| jotai | 3.1.2 |
 | redux | 5.0.1 |
 | @reduxjs/toolkit | 2.17.0 |
 | mobx | 7.1.11 |
@@ -79,7 +79,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| framer-motion | 15.0.4 |
+| framer-motion | 15.1.0 |
 | gsap | 3.15.1 |
 | @react-spring/web | 10.1.2 |
 
@@ -90,7 +90,7 @@ Latest stable versions of popular npm packages.
 | zod | 4.6.7 |
 | yup | 1.7.1 |
 | joi | 18.3.2 |
-| react-hook-form | 7.94.0 |
+| react-hook-form | 7.95.0 |
 | @hookform/resolvers | 7.1.2 |
 | valibot | 1.6.0 |
 
@@ -132,7 +132,7 @@ Latest stable versions of popular npm packages.
 | Package | Latest |
 |---------|--------|
 | drizzle-orm | 0.45.4 |
-| prisma | 8.0.1 |
+| prisma | 8.0.2 |
 | @prisma/client | 7.10.1 |
 | typeorm | 1.1.4 |
 | knex | 3.3.0 |
@@ -211,7 +211,7 @@ Latest stable versions of popular npm packages.
 | webpack | 5.114.5 |
 | esbuild | 0.28.2 |
 | tsup | 9.0.0 |
-| turbo | 2.11.18 |
+| turbo | 2.11.19 |
 | rollup | 5.2.1 |
 | eslint | 10.17.0 |
 | prettier | 3.10.3 |
@@ -247,7 +247,7 @@ Latest stable versions of popular npm packages.
 
 | Package | Latest |
 |---------|--------|
-| bullmq | 6.9.12 |
+| bullmq | 6.9.13 |
 | bee-queue | 2.0.0 |
 
 ### i18n
@@ -277,8 +277,8 @@ Latest stable versions of popular npm packages.
 | uuid | 14.0.3 |
 | nanoid | 6.0.2 |
 | semver | 7.8.6 |
-| glob | 15.0.20 |
-| minimatch | 11.0.31 |
+| glob | 15.0.21 |
+| minimatch | 11.0.33 |
 | dotenv | 18.0.10 |
 | commander | 15.1.0 |
 | inquirer | 16.0.3 |
