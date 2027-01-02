@@ -1,7 +1,7 @@
 # Rust Crate Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2027-01-01T09:19:55.329Z
+> Last updated: 2027-01-02T09:19:02.448Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -33,7 +33,7 @@ Latest stable versions from crates.io.
 | clap | 4.6.10 |
 | structopt | 0.3.26 |
 | anyhow | 1.0.106 |
-| thiserror | 2.0.30 |
+| thiserror | 2.0.32 |
 | color-eyre | 0.6.5 |
 | tracing | 0.1.45 |
 | tracing-subscriber | 0.3.24 |
@@ -53,7 +53,7 @@ Latest stable versions from crates.io.
 | config | 0.15.27 |
 | dotenvy | 0.15.7 |
 | askama | 0.16.1 |
-| tera | 2.4.0 |
+| tera | 2.5.0 |
 | mockall | 0.15.0 |
 | wiremock | 0.6.5 |
 | uuid | 1.30.1 |

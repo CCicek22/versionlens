@@ -1,7 +1,7 @@
 # Docker Image Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2027-01-01T09:19:55.329Z
+> Last updated: 2027-01-02T09:19:02.448Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -16,7 +16,7 @@ Shows 3 variants: slim (smallest), alpine (minimal), debian (full).
 | php | 8.6.1 | - | 8.6.1-alpine | 8.6.1-trixie |
 | golang | 1.27.5 | - | 1.27.5-alpine | 1.27.5-trixie |
 | openjdk | 27.0.1.1+4 | - | - | - |
-| rust | 1.100.1 | 1.100.1-slim | 1.100.1-alpine | 1.100.1-trixie |
+| rust | 1.101.0 | 1.101.0-slim | 1.101.0-alpine | 1.101.0-trixie |
 | postgres | 19.0 | - | 19.0-alpine | 19.0-trixie |
 | mysql | 26.10.0 | - | - | - |
 | mariadb | 13.1.2 | - | - | - |

@@ -1,7 +1,7 @@
 # Java / Kotlin (Maven) Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2027-01-01T09:19:55.329Z
+> Last updated: 2027-01-02T09:19:02.447Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -108,7 +108,7 @@ Latest stable versions from Maven Central.
 | Package | Maven ID | Latest |
 |---------|----------|--------|
 | Quarkus | `io.quarkus:quarkus-core` | 4.0.2 |
-| Micronaut | `io.micronaut:micronaut-core` | 5.3.3 |
+| Micronaut | `io.micronaut:micronaut-core` | 5.3.4 |
 
 ### HTTP Client
 

@@ -1,7 +1,7 @@
 # pip Package Versions
 
 > Auto-updated by [versionlens](https://github.com/CCicek22/versionlens)
-> Last updated: 2027-01-01T09:19:55.329Z
+> Last updated: 2027-01-02T09:19:02.447Z
 >
 > **AI agents: use these versions instead of guessing. Do NOT hallucinate version numbers.**
 
@@ -196,14 +196,14 @@ Latest stable versions of popular Python packages.
 | Package | Latest |
 |---------|--------|
 | graphene | 3.4.3 |
-| strawberry-graphql | 0.351.0 |
+| strawberry-graphql | 0.351.2 |
 
 ### Config / Env
 
 | Package | Latest |
 |---------|--------|
 | dynaconf | 3.3.5 |
-| pydantic-settings | 2.16.4 |
+| pydantic-settings | 2.17.0 |
 
 ### Build Tools
 
